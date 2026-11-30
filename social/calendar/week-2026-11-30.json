@@ -12,20 +12,179 @@
       "weekday": "monday",
       "slot_type": "baseline",
       "status": "planned",
-      "content_type": "decoder_ring",
-      "pillar": "Decoder Ring",
-      "topic_thesis": "Epimetabolic Rate is the only scoreboard that really matters in periods of fast change.",
-      "seed_topic_thesis": "Epimetabolic Rate is the only scoreboard that really matters in periods of fast change.",
-      "idea_status": "pending",
-      "angle": "Do not summarize the news; diagnose the pattern underneath it.",
-      "hook": "Most people are misreading what this story is actually about. epimetabolic rate is the only scoreboard that really matters in periods of fast change.",
+      "content_type": "extracted_insight",
+      "pillar": "Extracted Insights",
+      "topic_thesis": "Organizations should decide what to automate by the work’s interdependence structure, not by whether an AI can perform the task.",
+      "seed_topic_thesis": "Knowledge and myth solve different problems, and organizations fail when they confuse them.",
+      "idea_status": "developed",
+      "angle": "Use James D. Thompson’s distinction among pooled, sequential, and reciprocal interdependence as an operator’s map for assigning work to agents, interfaces, or mixed human-machine teams.",
+      "hook": "The most important AI workflow question is not “Can the agent do this?” It is “What has to keep adjusting while it does?”",
       "source_bundle_id": null,
       "timely_subject": null,
       "draft_ref": null,
       "winner_id": null,
       "risk_level": "low",
       "freshness_deadline": null,
-      "publish_payload": null
+      "publish_payload": null,
+      "novel_idea": {
+        "pass": true,
+        "topic_thesis": "Organizations should decide what to automate by the work’s interdependence structure, not by whether an AI can perform the task.",
+        "angle": "Use James D. Thompson’s distinction among pooled, sequential, and reciprocal interdependence as an operator’s map for assigning work to agents, interfaces, or mixed human-machine teams.",
+        "hook": "The most important AI workflow question is not “Can the agent do this?” It is “What has to keep adjusting while it does?”",
+        "argument_summary": "AI capability at an isolated task does not determine whether the surrounding workflow can be safely automated. Pooled work can be coordinated through standards and routed to doctrine-guided agents. Sequential work requires explicit plans, interfaces, and checkpoints because one output becomes another unit’s input. Reciprocal work changes through continuous mutual adjustment; when it is ambiguous, trust-laden, regulated, embodied, or difficult to reverse, treating it as modular moves unresolved ambiguity faster and creates contradiction, supervision, and accountability costs. Operators should therefore classify the interdependence before choosing the automation architecture: standards for pooled work, strong interfaces for sequential work, and Actor clusters with agent support for reciprocal work.",
+        "novelty_score": 9.4,
+        "closest_post_id": "019fae5f-c94c-be8f-7628-216e2ec120b9",
+        "novelty_rationale": "The closest prior post argues that people should not serve as middleware carrying context between agents; they should author doctrine and confront reality. This argument introduces a different causal mechanism and operator decision. It does not assign work based on a general human-versus-agent distinction. It assigns coordination architecture based on whether interdependence is pooled, sequential, or reciprocal. The substantive delta is a workflow-classification rule that explains why some agentic tasks can bypass human mediation while other apparently automatable tasks still require continuous mutual adjustment.",
+        "source_grounding": "The Coherence Ceiling section applies James D. Thompson’s three forms of interdependence: pooled work can be standardized, sequential work requires plans and interfaces, and reciprocal work requires mutual adjustment. It explicitly recommends routing modular work through doctrine-guided agents and reciprocal, ambiguous, high-stakes work through Actor clusters with agent support. The same section warns that direct doctrine-to-agent execution is powerful only where work is modular and doctrine is current; otherwise it moves ambiguity faster.",
+        "gate_version": 2,
+        "model": "gpt-5.6-sol",
+        "history_count": 98,
+        "history_fingerprint": "d02c4080f9fb0855ba21cc5bab0fcb7e0dd48b4b0a813562c532f840f8d18e20",
+        "developed_at": "2026-11-30T08:29:55.435Z"
+      },
+      "preparation": {
+        "status": "ready",
+        "prepared_at": "2026-11-30T08:31:24.762Z",
+        "history_fingerprint": "d02c4080f9fb0855ba21cc5bab0fcb7e0dd48b4b0a813562c532f840f8d18e20",
+        "attempts": [
+          {
+            "content_type": "decoder_ring",
+            "seed_topic_thesis": "Epimetabolic Rate is the only scoreboard that really matters in periods of fast change.",
+            "status": "failed",
+            "reason": "unexpected_error",
+            "error": "Gemini Deep Research create failed (404): {\"error\":{\"message\":\"The preview agent 'deep-research-pro-preview-12-2025' has been shut down. Please migrate your workloads to 'deep-research-preview-04-2026' instead.\",\"code\":\"not_found\"}}",
+            "details": null
+          },
+          {
+            "content_type": "extracted_insight",
+            "seed_topic_thesis": "Run Time and Ritual Time require different forms of accountability.",
+            "status": "skipped",
+            "reason": "no_passing_candidate",
+            "error": null,
+            "details": null
+          },
+          {
+            "content_type": "extracted_insight",
+            "seed_topic_thesis": "Knowledge and myth solve different problems, and organizations fail when they confuse them.",
+            "status": "prepared",
+            "reason": null,
+            "error": null,
+            "details": null
+          }
+        ],
+        "package": {
+          "version": 1,
+          "prepared_at": "2026-11-30T08:31:24.762Z",
+          "history_fingerprint": "d02c4080f9fb0855ba21cc5bab0fcb7e0dd48b4b0a813562c532f840f8d18e20",
+          "payload": {
+            "item_id": "8bec48686e72",
+            "scheduled_at": "2026-11-30T13:30:00.000Z",
+            "content_type": "extracted_insight",
+            "pillar": "Extracted Insights",
+            "topic_thesis": "Organizations should decide what to automate by the work’s interdependence structure, not by whether an AI can perform the task.",
+            "angle": "Use James D. Thompson’s distinction among pooled, sequential, and reciprocal interdependence as an operator’s map for assigning work to agents, interfaces, or mixed human-machine teams.",
+            "hook": "An AI can perform a task and still be the wrong unit to own it.",
+            "body_text": "An AI can perform a task and still be the wrong unit to own it.\n\nJames D. Thompson distinguished three kinds of interdependence. Pooled work can be standardized: separate units contribute independently. Sequential work needs plans and interfaces because one output becomes the next input. Reciprocal work requires mutual adjustment because each participant continuously changes the others’ work.\n\nThat distinction is an operator’s map for AI.\n\nRoute modular, pooled work to doctrine-guided agents. Put sequential work behind explicit interfaces, permissions, and stop conditions. Keep reciprocal, ambiguous, high-stakes work inside mixed human-machine teams.\n\nA live paving operation is reciprocal: plant output, truck flow, weather, and field conditions keep reshaping one another. Automating one task may be easy. Owning the changing whole is not.\n\nBefore asking what the model can do, map what the work depends on.",
+            "footer_text": "If you want the full framework behind these posts — the equation, the archetypes, the rituals, the simulation — The Dionysus Program is free at dionysusprogram.com.",
+            "footer_index": 7,
+            "footer_divider": "---",
+            "final_text": "An AI can perform a task and still be the wrong unit to own it.\n\nJames D. Thompson distinguished three kinds of interdependence. Pooled work can be standardized: separate units contribute independently. Sequential work needs plans and interfaces because one output becomes the next input. Reciprocal work requires mutual adjustment because each participant continuously changes the others’ work.\n\nThat distinction is an operator’s map for AI.\n\nRoute modular, pooled work to doctrine-guided agents. Put sequential work behind explicit interfaces, permissions, and stop conditions. Keep reciprocal, ambiguous, high-stakes work inside mixed human-machine teams.\n\nA live paving operation is reciprocal: plant output, truck flow, weather, and field conditions keep reshaping one another. Automating one task may be easy. Owning the changing whole is not.\n\nBefore asking what the model can do, map what the work depends on.\n\n---\n\nIf you want the full framework behind these posts — the equation, the archetypes, the rituals, the simulation — The Dionysus Program is free at dionysusprogram.com.",
+            "winning_candidate_id": "18f74f3f1a8a",
+            "winning_score": 8.9,
+            "source_refs": [],
+            "research_bundle_id": null,
+            "timely_subject": null
+          },
+          "prepared_note": {
+            "body": "An AI can perform a task and still be the wrong unit to own it.\n\nJames D. Thompson distinguished three kinds of interdependence. Pooled work can be standardized: separate units contribute independently. Sequential work needs plans and interfaces because one output becomes the next input. Reciprocal work requires mutual adjustment because each participant continuously changes the others’ work.\n\nThat distinction is an operator’s map for AI.\n\nRoute modular, pooled work to doctrine-guided agents. Put sequential work behind explicit interfaces, permissions, and stop conditions. Keep reciprocal, ambiguous, high-stakes work inside mixed human-machine teams.\n\nA live paving operation is reciprocal: plant output, truck flow, weather, and field conditions keep reshaping one another. Automating one task may be easy. Owning the changing whole is not.\n\nBefore asking what the model can do, map what the work depends on.",
+            "sourceMode": "canonical_package"
+          },
+          "x_preflight": {
+            "status": "dry_run",
+            "reason": null,
+            "payload": {
+              "source_channel": "linkedin",
+              "source_final_text_hash": "3317b6e0a9dc27ad214fddffc0d17b045b18051713d75a31d2b6429932fcb824",
+              "source_winning_candidate_id": "18f74f3f1a8a",
+              "text": "A scheduling agent books the crew perfectly. Then inventory slips, the customer changes access, and the permit window narrows. Each “correct” booking makes the next constraint worse.\n\nLocal automation can increase system-level rework when no one owns the changing dependencies.",
+              "winning_candidate_id": "0905031a95ee",
+              "winning_score": 8.6
+            },
+            "winnerCandidate": {
+              "id": "0905031a95ee",
+              "writer_model": "gpt-5.6-sol",
+              "prompt_variant": "concrete_consequence",
+              "post_text": "A scheduling agent books the crew perfectly. Then inventory slips, the customer changes access, and the permit window narrows. Each “correct” booking makes the next constraint worse.\n\nLocal automation can increase system-level rework when no one owns the changing dependencies.",
+              "self_notes": "Shows how correct local decisions can compound into operational failure."
+            },
+            "winnerScore": {
+              "id": "9af5a06d5a26",
+              "candidate_id": "0905031a95ee",
+              "clarity_score": 8.6,
+              "compression_score": 8.8,
+              "diagnostic_score": 8.8,
+              "anti_cheese_score": 8.7,
+              "x_fit_score": 9,
+              "novelty_score": 8.1,
+              "engagement_score": 8.5,
+              "overall_score": 8.6,
+              "pass": true,
+              "pass_fail_reasons": [
+                "Pass: fresh operational scene makes reciprocal dependencies visible without overexplaining the framework.",
+                "The conclusion cleanly identifies system-level rework and missing ownership.",
+                "Minor weakness: “makes the next constraint worse” compresses the causal chain more than the example fully supports."
+              ]
+            }
+          },
+          "winner_candidate": {
+            "id": "18f74f3f1a8a",
+            "writer_model": "gpt-5.6-sol",
+            "prompt_variant": "diagnosis_forward",
+            "post_text": "An AI can perform a task and still be the wrong unit to own it.\n\nJames D. Thompson distinguished three kinds of interdependence. Pooled work can be standardized: separate units contribute independently. Sequential work needs plans and interfaces because one output becomes the next input. Reciprocal work requires mutual adjustment because each participant continuously changes the others’ work.\n\nThat distinction is an operator’s map for AI.\n\nRoute modular, pooled work to doctrine-guided agents. Put sequential work behind explicit interfaces, permissions, and stop conditions. Keep reciprocal, ambiguous, high-stakes work inside mixed human-machine teams.\n\nA live paving operation is reciprocal: plant output, truck flow, weather, and field conditions keep reshaping one another. Automating one task may be easy. Owning the changing whole is not.\n\nBefore asking what the model can do, map what the work depends on.",
+            "self_notes": "Live candidate in diagnosis_forward mode."
+          },
+          "winner_score": {
+            "id": "fb0c129a2975",
+            "candidate_id": "18f74f3f1a8a",
+            "voice_score": 8.9,
+            "novelty_score": 8.5,
+            "engagement_score": 8.7,
+            "clarity_score": 9.3,
+            "risk_score": 9.5,
+            "citation_score": 9,
+            "linkedin_native_score": 8.9,
+            "overall_score": 8.9,
+            "pass": true,
+            "pass_fail_reasons": [
+              "The opener contains a useful and surprising distinction: task capability does not establish ownership suitability.",
+              "Turns Thompson’s framework into a clear operator map for agents, interfaces, and mixed teams.",
+              "Maintains one thesis and avoids article-summary sprawl despite covering all three categories.",
+              "The paving example supplies a concrete tell and clarifies why reciprocal work resists isolated automation.",
+              "The final line is concise, actionable, and directly follows from the framework.",
+              "No links, hashtags, emojis, policy violations, or duplication of a recent published idea.",
+              "Minor weakness: the middle section becomes slightly checklist-like, and the paving example is familiar from the publishing history."
+            ]
+          },
+          "package_gate": {
+            "pass": true,
+            "attempted_candidates": 1,
+            "note_linkedin_novelty_score": 8.5,
+            "note_linkedin_engagement_score": 8.7,
+            "x_status": "dry_run",
+            "x_novelty_score": 8.1,
+            "x_engagement_score": 8.5
+          },
+          "selection_reason": "memory_safe_top_choice",
+          "research_bundle": null
+        }
+      },
+      "fallback": {
+        "attempt": 2,
+        "selected_at": "2026-11-30T08:29:00.282Z",
+        "from_content_type": "decoder_ring",
+        "from_seed_topic_thesis": "Epimetabolic Rate is the only scoreboard that really matters in periods of fast change."
+      },
+      "skip_reason": null
     },
     {
       "id": "36e54105e0b3",
