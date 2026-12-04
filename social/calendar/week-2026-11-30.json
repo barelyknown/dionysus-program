@@ -219,20 +219,182 @@
       "weekday": "friday",
       "slot_type": "baseline",
       "status": "planned",
-      "content_type": "ritual_recipe",
-      "pillar": "Ritual Recipes",
-      "topic_thesis": "The Weekly Crossing is a practical recurring ritual for metabolizing drift before it hardens.",
-      "seed_topic_thesis": "The Weekly Crossing is a practical recurring ritual for metabolizing drift before it hardens.",
-      "idea_status": "pending",
-      "angle": "Start with a recurring problem and end with a usable move.",
-      "hook": "If your team keeps repeating the same failure, stop adding process. the weekly crossing is a practical recurring ritual for metabolizing drift before it hardens.",
+      "content_type": "extracted_insight",
+      "pillar": "Extracted Insights",
+      "topic_thesis": "The shorter a doctrine’s half-life, the narrower and more temporary an agent’s permissions should be.",
+      "seed_topic_thesis": "Run Time and Ritual Time require different forms of accountability.",
+      "idea_status": "developed",
+      "angle": "Treat autonomous authority as a time-bounded grant tied to doctrine freshness, not as a permanent reward for demonstrated capability.",
+      "hook": "Capability should not determine how long an agent keeps its permissions. Doctrine half-life should.",
       "source_bundle_id": null,
       "timely_subject": null,
       "draft_ref": null,
       "winner_id": null,
       "risk_level": "low",
       "freshness_deadline": null,
-      "publish_payload": null
+      "publish_payload": null,
+      "novel_idea": {
+        "pass": true,
+        "topic_thesis": "The shorter a doctrine’s half-life, the narrower and more temporary an agent’s permissions should be.",
+        "angle": "Treat autonomous authority as a time-bounded grant tied to doctrine freshness, not as a permanent reward for demonstrated capability.",
+        "hook": "Capability should not determine how long an agent keeps its permissions. Doctrine half-life should.",
+        "argument_summary": "Agents can remain highly capable and perfectly faithful after the strategic premises guiding them have expired. When permissions remain static while doctrine ages, autonomy scales stale instructions into coherent wrongness: locally correct actions that are globally harmful. Operators should therefore set permission scope and review cadence according to doctrine half-life. Fast-aging doctrine requires narrower blast radii, shorter authorization windows, and revalidation before continued autonomous action. If the doctrine becomes stale, ambiguous, or contested, permissions should contract until the map is updated.",
+        "novelty_score": 9.2,
+        "closest_post_id": "019ff648-1a52-a05b-2c6a-0622be944bdc",
+        "novelty_rationale": "The closest post argues that humans and machines should pass a Context Checksum before permissions expand. This argument addresses a different failure mechanism: temporal decay after deployment. Initial strategic alignment can be genuine, yet permissions can become unsafe when the doctrine’s validity expires. The substantive addition is an operator rule linking the duration and scope of autonomous authority to doctrine half-life, rather than treating permission as durable once earned.",
+        "source_grounding": "The source defines Doctrine Half-Life as how long doctrine remains valid, current, and understood before drift or world change makes it stale. It states that agents need current doctrine, bounded permissions, blast-radius limits, update cadence, and accountability when doctrine ages but an agent keeps acting. It also warns that faithful execution of a false map produces Coherent Wrongness and that stale doctrine can regulate confidently in the wrong direction.",
+        "gate_version": 2,
+        "model": "gpt-5.6-sol",
+        "history_count": 98,
+        "history_fingerprint": "d02c4080f9fb0855ba21cc5bab0fcb7e0dd48b4b0a813562c532f840f8d18e20",
+        "developed_at": "2026-12-04T13:27:48.475Z"
+      },
+      "preparation": {
+        "status": "ready",
+        "prepared_at": "2026-12-04T13:29:22.622Z",
+        "history_fingerprint": "d02c4080f9fb0855ba21cc5bab0fcb7e0dd48b4b0a813562c532f840f8d18e20",
+        "attempts": [
+          {
+            "content_type": "ritual_recipe",
+            "seed_topic_thesis": "The Weekly Crossing is a practical recurring ritual for metabolizing drift before it hardens.",
+            "status": "skipped",
+            "reason": "no_novel_idea",
+            "error": null,
+            "details": {
+              "item_id": "337a89260938",
+              "seed_topic_thesis": "The Weekly Crossing is a practical recurring ritual for metabolizing drift before it hardens.",
+              "history_count": 98,
+              "minimum_novelty_score": 8,
+              "missing_fields": [
+                "topic_thesis",
+                "angle",
+                "hook",
+                "argument_summary"
+              ],
+              "deterministic_duplicate_post_id": null,
+              "deterministic_duplicate_field": null,
+              "idea": {}
+            }
+          },
+          {
+            "content_type": "extracted_insight",
+            "seed_topic_thesis": "Run Time and Ritual Time require different forms of accountability.",
+            "status": "prepared",
+            "reason": null,
+            "error": null,
+            "details": null
+          }
+        ],
+        "package": {
+          "version": 1,
+          "prepared_at": "2026-12-04T13:29:22.622Z",
+          "history_fingerprint": "d02c4080f9fb0855ba21cc5bab0fcb7e0dd48b4b0a813562c532f840f8d18e20",
+          "payload": {
+            "item_id": "337a89260938",
+            "scheduled_at": "2026-12-04T13:30:00.000Z",
+            "content_type": "extracted_insight",
+            "pillar": "Extracted Insights",
+            "topic_thesis": "The shorter a doctrine’s half-life, the narrower and more temporary an agent’s permissions should be.",
+            "angle": "Treat autonomous authority as a time-bounded grant tied to doctrine freshness, not as a permanent reward for demonstrated capability.",
+            "hook": "An agent does not earn permanent authority by being right yesterday.",
+            "body_text": "An agent does not earn permanent authority by being right yesterday.\n\nDoctrine Half-Life is how long doctrine remains valid, current, and understood before the world—or the organization—moves on. Autonomous authority should expire on the same clock.\n\nConsider a pricing agent with permission to send customer quotes. Its evaluations may still pass. Its execution may be flawless. But if margin assumptions changed last week, every new quote scales stale doctrine into a real obligation.\n\nCapability is not the governing variable. Doctrine freshness is.\n\nThe shorter the doctrine’s half-life, the narrower and more temporary the agent’s permissions should be. Autonomy is a time-bounded grant, not a permanent reward.",
+            "footer_text": "This is from The Dionysus Program — a free field manual for leaders who need to metabolize disruption without burning their people. Read it at dionysusprogram.com.",
+            "footer_index": 0,
+            "footer_divider": "---",
+            "final_text": "An agent does not earn permanent authority by being right yesterday.\n\nDoctrine Half-Life is how long doctrine remains valid, current, and understood before the world—or the organization—moves on. Autonomous authority should expire on the same clock.\n\nConsider a pricing agent with permission to send customer quotes. Its evaluations may still pass. Its execution may be flawless. But if margin assumptions changed last week, every new quote scales stale doctrine into a real obligation.\n\nCapability is not the governing variable. Doctrine freshness is.\n\nThe shorter the doctrine’s half-life, the narrower and more temporary the agent’s permissions should be. Autonomy is a time-bounded grant, not a permanent reward.\n\n---\n\nThis is from The Dionysus Program — a free field manual for leaders who need to metabolize disruption without burning their people. Read it at dionysusprogram.com.",
+            "winning_candidate_id": "c043eb2033ad",
+            "winning_score": 8.9,
+            "source_refs": [],
+            "research_bundle_id": null,
+            "timely_subject": null
+          },
+          "prepared_note": {
+            "body": "An agent does not earn permanent authority by being right yesterday.\n\nDoctrine Half-Life is how long doctrine remains valid, current, and understood before the world—or the organization—moves on. Autonomous authority should expire on the same clock.\n\nConsider a pricing agent with permission to send customer quotes. Its evaluations may still pass. Its execution may be flawless. But if margin assumptions changed last week, every new quote scales stale doctrine into a real obligation.\n\nCapability is not the governing variable. Doctrine freshness is.\n\nThe shorter the doctrine’s half-life, the narrower and more temporary the agent’s permissions should be. Autonomy is a time-bounded grant, not a permanent reward.",
+            "sourceMode": "canonical_package"
+          },
+          "x_preflight": {
+            "status": "dry_run",
+            "reason": null,
+            "payload": {
+              "source_channel": "linkedin",
+              "source_final_text_hash": "8ddae39abb656b1b32568327636e60d4668b54b7c7bdd7c196ca02b0a9cadb82",
+              "source_winning_candidate_id": "c043eb2033ad",
+              "text": "Agent permissions should expire.\n\nPassing yesterday’s evaluation proves capability under yesterday’s assumptions. It says nothing about whether today’s pricing, risk, or policy still supports the same authority.\n\nAccess is a lease, not a medal.",
+              "winning_candidate_id": "199565befc35",
+              "winning_score": 8.4
+            },
+            "winnerCandidate": {
+              "id": "199565befc35",
+              "writer_model": "gpt-5.6-sol",
+              "prompt_variant": "sharp_claim",
+              "post_text": "Agent permissions should expire.\n\nPassing yesterday’s evaluation proves capability under yesterday’s assumptions. It says nothing about whether today’s pricing, risk, or policy still supports the same authority.\n\nAccess is a lease, not a medal.",
+              "self_notes": "Leads with the governing claim, then separates demonstrated capability from current authority. 228 characters."
+            },
+            "winnerScore": {
+              "id": "2a06cd7974e3",
+              "candidate_id": "199565befc35",
+              "clarity_score": 9.1,
+              "compression_score": 8.8,
+              "diagnostic_score": 9,
+              "anti_cheese_score": 7.2,
+              "x_fit_score": 8.8,
+              "novelty_score": 8,
+              "engagement_score": 7.9,
+              "overall_score": 8.4,
+              "pass": true,
+              "pass_fail_reasons": [
+                "Makes permission expiry—not stale execution—the main payload, giving it a sufficiently fresh governing claim.",
+                "Direct and compact; the “lease, not a medal” landing is slightly slogan-like but remains precise."
+              ]
+            }
+          },
+          "winner_candidate": {
+            "id": "c043eb2033ad",
+            "writer_model": "gpt-5.6-sol",
+            "prompt_variant": "diagnosis_forward",
+            "post_text": "An agent does not earn permanent authority by being right yesterday.\n\nDoctrine Half-Life is how long doctrine remains valid, current, and understood before the world—or the organization—moves on. Autonomous authority should expire on the same clock.\n\nConsider a pricing agent with permission to send customer quotes. Its evaluations may still pass. Its execution may be flawless. But if margin assumptions changed last week, every new quote scales stale doctrine into a real obligation.\n\nCapability is not the governing variable. Doctrine freshness is.\n\nThe shorter the doctrine’s half-life, the narrower and more temporary the agent’s permissions should be. Autonomy is a time-bounded grant, not a permanent reward.",
+            "self_notes": "Live candidate in diagnosis_forward mode."
+          },
+          "winner_score": {
+            "id": "88dbaa309780",
+            "candidate_id": "c043eb2033ad",
+            "voice_score": 9.2,
+            "novelty_score": 8.2,
+            "engagement_score": 8.7,
+            "clarity_score": 9.4,
+            "risk_score": 9.5,
+            "citation_score": 9.3,
+            "linkedin_native_score": 9.1,
+            "overall_score": 8.9,
+            "pass": true,
+            "pass_fail_reasons": [
+              "Sharp substantive opener directly challenges competence-based permissioning.",
+              "The pricing-agent example supplies a concrete consequence: stale doctrine becomes a customer obligation.",
+              "Explains doctrine half-life plainly and stays focused on one claim.",
+              "Distinct enough from the recent Context Checksum post because it treats autonomy as an expiring grant, not merely permission that must pass an alignment test.",
+              "Slight thesis repetition across the opener, standalone distinction, and close, but the post remains concise and high-signal."
+            ]
+          },
+          "package_gate": {
+            "pass": true,
+            "attempted_candidates": 1,
+            "note_linkedin_novelty_score": 8.2,
+            "note_linkedin_engagement_score": 8.7,
+            "x_status": "dry_run",
+            "x_novelty_score": 8,
+            "x_engagement_score": 7.9
+          },
+          "selection_reason": "memory_safe_top_choice",
+          "research_bundle": null
+        }
+      },
+      "fallback": {
+        "attempt": 1,
+        "selected_at": "2026-12-04T13:26:38.614Z",
+        "from_content_type": "ritual_recipe",
+        "from_seed_topic_thesis": "The Weekly Crossing is a practical recurring ritual for metabolizing drift before it hardens."
+      },
+      "skip_reason": null
     }
   ]
 }
