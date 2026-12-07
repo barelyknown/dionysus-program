@@ -12,20 +12,185 @@
       "weekday": "monday",
       "slot_type": "baseline",
       "status": "planned",
-      "content_type": "decoder_ring",
-      "pillar": "Decoder Ring",
-      "topic_thesis": "Epimetabolic Rate is the only scoreboard that really matters in periods of fast change.",
-      "seed_topic_thesis": "Epimetabolic Rate is the only scoreboard that really matters in periods of fast change.",
-      "idea_status": "pending",
-      "angle": "Do not summarize the news; diagnose the pattern underneath it.",
-      "hook": "Most people are misreading what this story is actually about. epimetabolic rate is the only scoreboard that really matters in periods of fast change.",
+      "content_type": "extracted_insight",
+      "pillar": "Extracted Insights",
+      "topic_thesis": "Autonomous permissions should expire when the doctrine governing them reaches its half-life.",
+      "seed_topic_thesis": "Crimes Against Ren are real because truth can still be weaponized against the substrate that makes truth possible.",
+      "idea_status": "developed",
+      "angle": "Shift AI governance from permanent access controls to time-bounded authority. Permission should depend not only on what an agent can do, but on whether the organizational premises guiding it are still current.",
+      "hook": "An agent’s authority should expire before its doctrine does.",
       "source_bundle_id": null,
       "timely_subject": null,
       "draft_ref": null,
       "winner_id": null,
       "risk_level": "low",
       "freshness_deadline": null,
-      "publish_payload": null
+      "publish_payload": null,
+      "novel_idea": {
+        "pass": true,
+        "topic_thesis": "Autonomous permissions should expire when the doctrine governing them reaches its half-life.",
+        "angle": "Shift AI governance from permanent access controls to time-bounded authority. Permission should depend not only on what an agent can do, but on whether the organizational premises guiding it are still current.",
+        "hook": "An agent’s authority should expire before its doctrine does.",
+        "argument_summary": "Organizations usually expand an agent’s permissions after its outputs pass evaluations, then leave those permissions in place. But faithful execution becomes dangerous when the governing doctrine ages: the agent keeps acting coherently from premises the organization no longer understands or endorses. A stale doctrine therefore turns the regulator into a source of disturbance. Operators should give consequential permissions an expiry date tied to doctrine half-life, then require renewed doctrine, independent context checks, and current reality feedback before restoring authority. This differs from testing alignment at deployment; it governs how authority decays after deployment.",
+        "novelty_score": 9,
+        "closest_post_id": "019ff648-1a52-a05b-2c6a-0622be944bdc",
+        "novelty_rationale": "The closest post requires humans and machines to pass a Context Checksum before permissions increase. This argument addresses a different failure mechanism and operator decision: permissions that were justified initially can become unsafe solely because doctrine ages. The substantive delta is temporal governance—authority must expire or contract as its governing premises decay, even when task performance remains strong and the original checksum was passed.",
+        "source_grounding": "The source defines doctrine half-life as how long doctrine remains valid, current, and understood; states that permissions should rise only when doctrine, evaluations, and Actor feedback are mature; asks who is accountable when doctrine ages but an agent keeps acting; and warns that stale doctrine can become worse than none because a false model regulates confidently and becomes a disturbance generator.",
+        "gate_version": 2,
+        "model": "gpt-5.6-sol",
+        "history_count": 98,
+        "history_fingerprint": "d02c4080f9fb0855ba21cc5bab0fcb7e0dd48b4b0a813562c532f840f8d18e20",
+        "developed_at": "2026-12-07T08:22:12.419Z"
+      },
+      "preparation": {
+        "status": "ready",
+        "prepared_at": "2026-12-07T08:23:45.470Z",
+        "history_fingerprint": "d02c4080f9fb0855ba21cc5bab0fcb7e0dd48b4b0a813562c532f840f8d18e20",
+        "attempts": [
+          {
+            "content_type": "decoder_ring",
+            "seed_topic_thesis": "Epimetabolic Rate is the only scoreboard that really matters in periods of fast change.",
+            "status": "failed",
+            "reason": "unexpected_error",
+            "error": "Gemini Deep Research create failed (404): {\"error\":{\"message\":\"The preview agent 'deep-research-pro-preview-12-2025' has been shut down. Please migrate your workloads to 'deep-research-preview-04-2026' instead.\",\"code\":\"not_found\"}}",
+            "details": null
+          },
+          {
+            "content_type": "extracted_insight",
+            "seed_topic_thesis": "Run Time and Ritual Time require different forms of accountability.",
+            "status": "skipped",
+            "reason": "package_gate_failed",
+            "error": null,
+            "details": null
+          },
+          {
+            "content_type": "extracted_insight",
+            "seed_topic_thesis": "Knowledge and myth solve different problems, and organizations fail when they confuse them.",
+            "status": "skipped",
+            "reason": "no_passing_candidate",
+            "error": null,
+            "details": null
+          },
+          {
+            "content_type": "extracted_insight",
+            "seed_topic_thesis": "Crimes Against Ren are real because truth can still be weaponized against the substrate that makes truth possible.",
+            "status": "prepared",
+            "reason": null,
+            "error": null,
+            "details": null
+          }
+        ],
+        "package": {
+          "version": 1,
+          "prepared_at": "2026-12-07T08:23:45.470Z",
+          "history_fingerprint": "d02c4080f9fb0855ba21cc5bab0fcb7e0dd48b4b0a813562c532f840f8d18e20",
+          "payload": {
+            "item_id": "7d11ea360d82",
+            "scheduled_at": "2026-12-07T13:30:00.000Z",
+            "content_type": "extracted_insight",
+            "pillar": "Extracted Insights",
+            "topic_thesis": "Autonomous permissions should expire when the doctrine governing them reaches its half-life.",
+            "angle": "Shift AI governance from permanent access controls to time-bounded authority. Permission should depend not only on what an agent can do, but on whether the organizational premises guiding it are still current.",
+            "hook": "The most dangerous AI permission is the one nobody remembers granting.",
+            "body_text": "The most dangerous AI permission is the one nobody remembers granting.\n\nDoctrine Half-Life is how long doctrine remains valid, current, and understood before drift or world change makes it stale.\n\nConsider a pricing agent authorized to discount based on a growth strategy. Capacity tightens. Margins matter again. The agent still has the same access—and executes yesterday’s strategy perfectly.\n\nThat is why autonomous authority should carry a doctrine version and an expiration. When the governing doctrine reaches its half-life, permissions should step down from action to recommendation until the premises are reviewed and renewed.\n\nDon’t grant autonomy permanently. Lease it to living doctrine.",
+            "footer_text": "I wrote The Dionysus Program because the tools I needed to lead through accelerating change did not exist in one place. Now they do, and they are free. dionysusprogram.com",
+            "footer_index": 4,
+            "footer_divider": "---",
+            "final_text": "The most dangerous AI permission is the one nobody remembers granting.\n\nDoctrine Half-Life is how long doctrine remains valid, current, and understood before drift or world change makes it stale.\n\nConsider a pricing agent authorized to discount based on a growth strategy. Capacity tightens. Margins matter again. The agent still has the same access—and executes yesterday’s strategy perfectly.\n\nThat is why autonomous authority should carry a doctrine version and an expiration. When the governing doctrine reaches its half-life, permissions should step down from action to recommendation until the premises are reviewed and renewed.\n\nDon’t grant autonomy permanently. Lease it to living doctrine.\n\n---\n\nI wrote The Dionysus Program because the tools I needed to lead through accelerating change did not exist in one place. Now they do, and they are free. dionysusprogram.com",
+            "winning_candidate_id": "5dd65e7a8e9e",
+            "winning_score": 9,
+            "source_refs": [],
+            "research_bundle_id": null,
+            "timely_subject": null
+          },
+          "prepared_note": {
+            "body": "The most dangerous AI permission is the one nobody remembers granting.\n\nDoctrine Half-Life is how long doctrine remains valid, current, and understood before drift or world change makes it stale.\n\nConsider a pricing agent authorized to discount based on a growth strategy. Capacity tightens. Margins matter again. The agent still has the same access—and executes yesterday’s strategy perfectly.\n\nThat is why autonomous authority should carry a doctrine version and an expiration. When the governing doctrine reaches its half-life, permissions should step down from action to recommendation until the premises are reviewed and renewed.\n\nDon’t grant autonomy permanently. Lease it to living doctrine.",
+            "sourceMode": "canonical_package"
+          },
+          "x_preflight": {
+            "status": "dry_run",
+            "reason": null,
+            "payload": {
+              "source_channel": "linkedin",
+              "source_final_text_hash": "68da18cec0df129f0846a298cb9917b6ab1b9f5a582c09fde4fc309289a4d0b2",
+              "source_winning_candidate_id": "5dd65e7a8e9e",
+              "text": "AI permissions should expire before the credentials do.\n\nAccess control answers who may act. It rarely asks whether the premise behind that authority is still true. When doctrine goes stale, autonomy should fall back to recommendation.",
+              "winning_candidate_id": "03434677d380",
+              "winning_score": 7.8
+            },
+            "winnerCandidate": {
+              "id": "03434677d380",
+              "writer_model": "gpt-5.6-sol",
+              "prompt_variant": "sharp_claim",
+              "post_text": "AI permissions should expire before the credentials do.\n\nAccess control answers who may act. It rarely asks whether the premise behind that authority is still true. When doctrine goes stale, autonomy should fall back to recommendation.",
+              "self_notes": "Separates technical access from the continuing validity of its premise."
+            },
+            "winnerScore": {
+              "id": "8e1424604e17",
+              "candidate_id": "03434677d380",
+              "clarity_score": 8.8,
+              "compression_score": 8.7,
+              "diagnostic_score": 9,
+              "anti_cheese_score": 8.5,
+              "x_fit_score": 8.6,
+              "novelty_score": 7.4,
+              "engagement_score": 7.1,
+              "overall_score": 7.8,
+              "pass": true,
+              "pass_fail_reasons": [
+                "The expiration and downgrade-to-recommendation mechanism advances beyond the recent authority posts.",
+                "Compact and precise, though its advice framing and lack of a concrete consequence limit engagement."
+              ]
+            }
+          },
+          "winner_candidate": {
+            "id": "5dd65e7a8e9e",
+            "writer_model": "gpt-5.6-sol",
+            "prompt_variant": "hook_forward",
+            "post_text": "The most dangerous AI permission is the one nobody remembers granting.\n\nDoctrine Half-Life is how long doctrine remains valid, current, and understood before drift or world change makes it stale.\n\nConsider a pricing agent authorized to discount based on a growth strategy. Capacity tightens. Margins matter again. The agent still has the same access—and executes yesterday’s strategy perfectly.\n\nThat is why autonomous authority should carry a doctrine version and an expiration. When the governing doctrine reaches its half-life, permissions should step down from action to recommendation until the premises are reviewed and renewed.\n\nDon’t grant autonomy permanently. Lease it to living doctrine.",
+            "self_notes": "Live candidate in hook_forward mode."
+          },
+          "winner_score": {
+            "id": "8c48baf086b0",
+            "candidate_id": "5dd65e7a8e9e",
+            "voice_score": 9.1,
+            "novelty_score": 8.4,
+            "engagement_score": 8.8,
+            "clarity_score": 9.3,
+            "risk_score": 9.5,
+            "citation_score": 9.2,
+            "linkedin_native_score": 9.1,
+            "overall_score": 9,
+            "pass": true,
+            "pass_fail_reasons": [
+              "Strong opener creates immediate consequence and pattern recognition.",
+              "Distinct extension of recent permission-governance material: authority expires with doctrine rather than merely requiring initial alignment.",
+              "Concrete pricing example makes doctrine decay operationally legible.",
+              "Concise, well structured, and ends with a sharp, memorable implication.",
+              "Grounded in the source definitions of Doctrine Half-Life, doctrine versioning, and permission boundaries.",
+              "Complies with length and no-emoji/no-hashtag/no-link requirements."
+            ]
+          },
+          "package_gate": {
+            "pass": true,
+            "attempted_candidates": 1,
+            "note_linkedin_novelty_score": 8.4,
+            "note_linkedin_engagement_score": 8.8,
+            "x_status": "dry_run",
+            "x_novelty_score": 7.4,
+            "x_engagement_score": 7.1
+          },
+          "selection_reason": "memory_safe_top_choice",
+          "research_bundle": null
+        }
+      },
+      "fallback": {
+        "attempt": 3,
+        "selected_at": "2026-12-07T08:19:50.299Z",
+        "from_content_type": "decoder_ring",
+        "from_seed_topic_thesis": "Epimetabolic Rate is the only scoreboard that really matters in periods of fast change."
+      },
+      "skip_reason": null
     },
     {
       "id": "8dd26253ef4f",
