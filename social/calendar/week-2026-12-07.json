@@ -203,18 +203,168 @@
       "status": "planned",
       "content_type": "extracted_insight",
       "pillar": "Extracted Insights",
-      "topic_thesis": "Run Time and Ritual Time require different forms of accountability.",
-      "seed_topic_thesis": "Run Time and Ritual Time require different forms of accountability.",
-      "idea_status": "pending",
-      "angle": "Name the concept, explain it plainly, and show why it matters now.",
-      "hook": "The mistake leaders keep making is thinking run time and ritual time require different forms of accountability.",
+      "topic_thesis": "Autonomous permissions should expire when the doctrine behind them becomes stale; otherwise reliable agents become the fastest executors of yesterday’s truth.",
+      "seed_topic_thesis": "Knowledge and myth solve different problems, and organizations fail when they confuse them.",
+      "idea_status": "developed",
+      "angle": "Use doctrine half-life as an operating boundary for autonomy: access to customers, money, production systems, or irreversible commitments should be renewed only after the governing doctrine is confirmed current.",
+      "hook": "Your agent’s credentials may still be valid while its strategy has already expired.",
       "source_bundle_id": null,
       "timely_subject": null,
       "draft_ref": null,
       "winner_id": null,
       "risk_level": "low",
       "freshness_deadline": null,
-      "publish_payload": null
+      "publish_payload": null,
+      "novel_idea": {
+        "pass": true,
+        "topic_thesis": "Autonomous permissions should expire when the doctrine behind them becomes stale; otherwise reliable agents become the fastest executors of yesterday’s truth.",
+        "angle": "Use doctrine half-life as an operating boundary for autonomy: access to customers, money, production systems, or irreversible commitments should be renewed only after the governing doctrine is confirmed current.",
+        "hook": "Your agent’s credentials may still be valid while its strategy has already expired.",
+        "argument_summary": "Agent permissions are usually treated as durable once capability and alignment have been demonstrated. But doctrine has a half-life: its diagnosis, tradeoffs, and instructions become stale as reality changes. An agent can therefore remain perfectly faithful while becoming strategically wrong. Because autonomous systems execute faster and more consistently than people, stale doctrine turns reliability into an accelerant of coherent wrongness. The operator decision is temporal, not merely technical: tie consequential permissions to the validity and version of the doctrine that justified them, and require renewed review when that doctrine ages or reality contradicts it. This differs from testing shared context before granting permission; it argues that permission must also end when its strategic basis expires.",
+        "novelty_score": 9,
+        "closest_post_id": "019ff648-1a52-a05b-2c6a-0622be944bdc",
+        "novelty_rationale": "The closest prior post argues that humans and machines should pass a Context Checksum before autonomous permissions are broadened. This argument addresses a different failure mechanism and operator decision: alignment can be correct when permission is granted and become dangerous later because doctrine decays. The substantive delta is replacing one-time permission qualification with ongoing permission bounded by doctrine half-life. It also extends beyond the coherent-wrongness post by specifying a concrete temporal control rather than only requiring reality feedback.",
+        "source_grounding": "The source defines doctrine half-life as how long doctrine remains valid, current, and understood before drift or world change makes it stale. It states that bounded agents require current doctrine, permissions, evaluations, stop conditions, escalation triggers, and update ownership; the Readiness Gate explicitly asks who is accountable if doctrine ages while an agent keeps acting. The source also warns that stale doctrine can regulate confidently from a false model and that high-stakes autonomy is appropriate only where doctrine, evaluations, and Actor feedback are mature.",
+        "gate_version": 2,
+        "model": "gpt-5.6-sol",
+        "history_count": 98,
+        "history_fingerprint": "d02c4080f9fb0855ba21cc5bab0fcb7e0dd48b4b0a813562c532f840f8d18e20",
+        "developed_at": "2026-12-09T11:31:08.457Z"
+      },
+      "preparation": {
+        "status": "ready",
+        "prepared_at": "2026-12-09T11:32:15.337Z",
+        "history_fingerprint": "d02c4080f9fb0855ba21cc5bab0fcb7e0dd48b4b0a813562c532f840f8d18e20",
+        "attempts": [
+          {
+            "content_type": "extracted_insight",
+            "seed_topic_thesis": "Run Time and Ritual Time require different forms of accountability.",
+            "status": "skipped",
+            "reason": "no_passing_candidate",
+            "error": null,
+            "details": null
+          },
+          {
+            "content_type": "extracted_insight",
+            "seed_topic_thesis": "Knowledge and myth solve different problems, and organizations fail when they confuse them.",
+            "status": "prepared",
+            "reason": null,
+            "error": null,
+            "details": null
+          }
+        ],
+        "package": {
+          "version": 1,
+          "prepared_at": "2026-12-09T11:32:15.337Z",
+          "history_fingerprint": "d02c4080f9fb0855ba21cc5bab0fcb7e0dd48b4b0a813562c532f840f8d18e20",
+          "payload": {
+            "item_id": "8dd26253ef4f",
+            "scheduled_at": "2026-12-09T13:30:00.000Z",
+            "content_type": "extracted_insight",
+            "pillar": "Extracted Insights",
+            "topic_thesis": "Autonomous permissions should expire when the doctrine behind them becomes stale; otherwise reliable agents become the fastest executors of yesterday’s truth.",
+            "angle": "Use doctrine half-life as an operating boundary for autonomy: access to customers, money, production systems, or irreversible commitments should be renewed only after the governing doctrine is confirmed current.",
+            "hook": "A reliable agent executing stale doctrine is not safe. It is yesterday’s truth with perfect follow-through.",
+            "body_text": "A reliable agent executing stale doctrine is not safe. It is yesterday’s truth with perfect follow-through.\n\nDoctrine Half-Life is how long doctrine remains valid, current, and understood before drift or world change makes it stale. Autonomous permissions should not last longer.\n\nConsider an agent authorized to issue customer credits under a retention policy. The policy changes. The permission doesn’t. The agent keeps doing exactly what it was told—quickly, consistently, and now incorrectly.\n\nPermission to touch customers, money, production systems, or irreversible commitments should expire by default. Renewal should require confirming that the governing doctrine is still current, owned, and connected to reality.\n\nDo not grant autonomy once. Lease it for the life of the doctrine.",
+            "footer_text": "The Dionysus Program is a free book about what happens when knowledge moves faster than identity. It is not theory. It is survival equipment. dionysusprogram.com",
+            "footer_index": 13,
+            "footer_divider": "---",
+            "final_text": "A reliable agent executing stale doctrine is not safe. It is yesterday’s truth with perfect follow-through.\n\nDoctrine Half-Life is how long doctrine remains valid, current, and understood before drift or world change makes it stale. Autonomous permissions should not last longer.\n\nConsider an agent authorized to issue customer credits under a retention policy. The policy changes. The permission doesn’t. The agent keeps doing exactly what it was told—quickly, consistently, and now incorrectly.\n\nPermission to touch customers, money, production systems, or irreversible commitments should expire by default. Renewal should require confirming that the governing doctrine is still current, owned, and connected to reality.\n\nDo not grant autonomy once. Lease it for the life of the doctrine.\n\n---\n\nThe Dionysus Program is a free book about what happens when knowledge moves faster than identity. It is not theory. It is survival equipment. dionysusprogram.com",
+            "winning_candidate_id": "1f7b64d4d701",
+            "winning_score": 8.8,
+            "source_refs": [],
+            "research_bundle_id": null,
+            "timely_subject": null
+          },
+          "prepared_note": {
+            "body": "A reliable agent executing stale doctrine is not safe. It is yesterday’s truth with perfect follow-through.\n\nDoctrine Half-Life is how long doctrine remains valid, current, and understood before drift or world change makes it stale. Autonomous permissions should not last longer.\n\nConsider an agent authorized to issue customer credits under a retention policy. The policy changes. The permission doesn’t. The agent keeps doing exactly what it was told—quickly, consistently, and now incorrectly.\n\nPermission to touch customers, money, production systems, or irreversible commitments should expire by default. Renewal should require confirming that the governing doctrine is still current, owned, and connected to reality.\n\nDo not grant autonomy once. Lease it for the life of the doctrine.",
+            "sourceMode": "canonical_package"
+          },
+          "x_preflight": {
+            "status": "dry_run",
+            "reason": null,
+            "payload": {
+              "source_channel": "linkedin",
+              "source_final_text_hash": "d9f8cbcfba0d0130f05e880476086e9cfb6b0245fc5cedef1440259ee561c83c",
+              "source_winning_candidate_id": "1f7b64d4d701",
+              "text": "We expire passwords every 90 days, then let an agent’s authority to spend money run forever.\n\nCredentials answer whether a system may act. Doctrine answers whether the action still makes sense. The second clock is usually shorter—and far more consequential.",
+              "winning_candidate_id": "eb16844909de",
+              "winning_score": 8.1
+            },
+            "winnerCandidate": {
+              "id": "eb16844909de",
+              "writer_model": "gpt-5.6-sol",
+              "prompt_variant": "surprising_contrast",
+              "post_text": "We expire passwords every 90 days, then let an agent’s authority to spend money run forever.\n\nCredentials answer whether a system may act. Doctrine answers whether the action still makes sense. The second clock is usually shorter—and far more consequential.",
+              "self_notes": "Contrasts familiar credential expiration with the neglected expiration of business authority."
+            },
+            "winnerScore": {
+              "id": "d0a83525e2ab",
+              "candidate_id": "eb16844909de",
+              "clarity_score": 8.5,
+              "compression_score": 8.9,
+              "diagnostic_score": 8.7,
+              "anti_cheese_score": 8.4,
+              "x_fit_score": 8.8,
+              "novelty_score": 8.2,
+              "engagement_score": 8.4,
+              "overall_score": 8.1,
+              "pass": true,
+              "pass_fail_reasons": [
+                "Fresh, immediately legible contrast between credential expiration and expiring business authority.",
+                "The second clock provides a clean diagnostic and a strong landing without turning into an advice list.",
+                "Minor precision risk: routine 90-day password rotation is no longer universal best practice, and authorization—not credentials alone—determines whether a system may act."
+              ]
+            }
+          },
+          "winner_candidate": {
+            "id": "1f7b64d4d701",
+            "writer_model": "gpt-5.6-sol",
+            "prompt_variant": "diagnosis_forward",
+            "post_text": "A reliable agent executing stale doctrine is not safe. It is yesterday’s truth with perfect follow-through.\n\nDoctrine Half-Life is how long doctrine remains valid, current, and understood before drift or world change makes it stale. Autonomous permissions should not last longer.\n\nConsider an agent authorized to issue customer credits under a retention policy. The policy changes. The permission doesn’t. The agent keeps doing exactly what it was told—quickly, consistently, and now incorrectly.\n\nPermission to touch customers, money, production systems, or irreversible commitments should expire by default. Renewal should require confirming that the governing doctrine is still current, owned, and connected to reality.\n\nDo not grant autonomy once. Lease it for the life of the doctrine.",
+            "self_notes": "Live candidate in diagnosis_forward mode."
+          },
+          "winner_score": {
+            "id": "5cd13d885e63",
+            "candidate_id": "1f7b64d4d701",
+            "voice_score": 9.1,
+            "novelty_score": 8.1,
+            "engagement_score": 8.8,
+            "clarity_score": 9.4,
+            "risk_score": 1.3,
+            "citation_score": 9.2,
+            "linkedin_native_score": 9.1,
+            "overall_score": 8.8,
+            "pass": true,
+            "pass_fail_reasons": [
+              "The opener creates immediate tension through a sharp distinction between reliability and safety.",
+              "The customer-credit example gives the idea a concrete operational tell and visible consequence without padding.",
+              "Defines Doctrine Half-Life plainly and turns it into a specific operating boundary for autonomous permissions.",
+              "The closing line—“Lease it for the life of the doctrine”—is concise, memorable, and directly actionable.",
+              "Adjacent to the recent Context Checksum post, but the expiration-by-default mechanism is a sufficiently distinct operating idea rather than a restatement.",
+              "Complies with the no-link, no-emoji, no-hashtag, and length requirements."
+            ]
+          },
+          "package_gate": {
+            "pass": true,
+            "attempted_candidates": 1,
+            "note_linkedin_novelty_score": 8.1,
+            "note_linkedin_engagement_score": 8.8,
+            "x_status": "dry_run",
+            "x_novelty_score": 8.2,
+            "x_engagement_score": 8.4
+          },
+          "selection_reason": "memory_safe_top_choice",
+          "research_bundle": null
+        }
+      },
+      "fallback": {
+        "attempt": 1,
+        "selected_at": "2026-12-09T11:30:20.827Z",
+        "from_content_type": "extracted_insight",
+        "from_seed_topic_thesis": "Run Time and Ritual Time require different forms of accountability."
+      },
+      "skip_reason": null
     },
     {
       "id": "739c8bd4133f",
