@@ -375,20 +375,191 @@
       "weekday": "friday",
       "slot_type": "baseline",
       "status": "planned",
-      "content_type": "ritual_recipe",
-      "pillar": "Ritual Recipes",
-      "topic_thesis": "The Weekly Crossing is a practical recurring ritual for metabolizing drift before it hardens.",
-      "seed_topic_thesis": "The Weekly Crossing is a practical recurring ritual for metabolizing drift before it hardens.",
-      "idea_status": "pending",
-      "angle": "Start with a recurring problem and end with a usable move.",
-      "hook": "If your team keeps repeating the same failure, stop adding process. the weekly crossing is a practical recurring ritual for metabolizing drift before it hardens.",
+      "content_type": "extracted_insight",
+      "pillar": "Extracted Insights",
+      "topic_thesis": "Every autonomous agent permission should expire with the doctrine that justified it, because reliable execution from a stale map creates systematic error.",
+      "seed_topic_thesis": "Knowledge and myth solve different problems, and organizations fail when they confuse them.",
+      "idea_status": "developed",
+      "angle": "Shift AI governance from permanent access levels to doctrine-linked permission leases. Autonomy must be revalidated when the underlying diagnosis, tradeoffs, or constraints change.",
+      "hook": "An AI agent can pass every evaluation today and become dangerous tomorrow without changing at all.",
       "source_bundle_id": null,
       "timely_subject": null,
       "draft_ref": null,
       "winner_id": null,
       "risk_level": "low",
       "freshness_deadline": null,
-      "publish_payload": null
+      "publish_payload": null,
+      "novel_idea": {
+        "pass": true,
+        "topic_thesis": "Every autonomous agent permission should expire with the doctrine that justified it, because reliable execution from a stale map creates systematic error.",
+        "angle": "Shift AI governance from permanent access levels to doctrine-linked permission leases. Autonomy must be revalidated when the underlying diagnosis, tradeoffs, or constraints change.",
+        "hook": "An AI agent can pass every evaluation today and become dangerous tomorrow without changing at all.",
+        "argument_summary": "Organizations usually treat permission as a durable reward for demonstrated capability and alignment. But an agent’s safe authority depends on the doctrine supplying its premises, and doctrine has a half-life. As markets, commitments, and strategy change, the agent may continue executing an obsolete instruction set with perfect fidelity. That makes staleness more dangerous than ordinary unreliability: consistent execution scales the same outdated decision across every permitted action. The operator decision is to bind each permission to a doctrine version, owner, review date, and expiration condition. When the doctrine expires or materially changes, the permission should automatically narrow until context and evaluations are renewed.",
+        "novelty_score": 9.2,
+        "closest_post_id": "019ff648-1a52-a05b-2c6a-0622be944bdc",
+        "novelty_rationale": "The closest post requires a Context Checksum before broader permissions are granted. This argument addresses a different failure mechanism: temporal decay after permission has already been granted. Even an agent that passed the checksum can become incoherent when its doctrine ages. The new operator decision is therefore not another pre-deployment alignment check, but doctrine-linked permission expiration and reauthorization.",
+        "source_grounding": "The source defines Doctrine Half-Life as the period before doctrine becomes stale, says bounded agency requires current doctrine and permissions, and asks who is accountable when doctrine ages but an agent keeps acting. It also warns that stale doctrine can regulate confidently from a false model, turning the regulator into a source of disturbance. Appendix B requires versioned doctrine, permission levels, update ownership, and deletion of obsolete automations.",
+        "gate_version": 2,
+        "model": "gpt-5.6-sol",
+        "history_count": 98,
+        "history_fingerprint": "d02c4080f9fb0855ba21cc5bab0fcb7e0dd48b4b0a813562c532f840f8d18e20",
+        "developed_at": "2026-12-11T15:13:29.281Z"
+      },
+      "preparation": {
+        "status": "ready",
+        "prepared_at": "2026-12-11T15:14:48.905Z",
+        "history_fingerprint": "d02c4080f9fb0855ba21cc5bab0fcb7e0dd48b4b0a813562c532f840f8d18e20",
+        "attempts": [
+          {
+            "content_type": "ritual_recipe",
+            "seed_topic_thesis": "The Weekly Crossing is a practical recurring ritual for metabolizing drift before it hardens.",
+            "status": "failed",
+            "reason": "unexpected_error",
+            "error": "Unterminated string in JSON at position 2101",
+            "details": null
+          },
+          {
+            "content_type": "extracted_insight",
+            "seed_topic_thesis": "Run Time and Ritual Time require different forms of accountability.",
+            "status": "skipped",
+            "reason": "no_novel_idea",
+            "error": null,
+            "details": {
+              "item_id": "739c8bd4133f",
+              "seed_topic_thesis": "Run Time and Ritual Time require different forms of accountability.",
+              "history_count": 98,
+              "minimum_novelty_score": 8,
+              "missing_fields": [
+                "topic_thesis",
+                "angle",
+                "hook",
+                "argument_summary"
+              ],
+              "deterministic_duplicate_post_id": null,
+              "deterministic_duplicate_field": null,
+              "idea": {}
+            }
+          },
+          {
+            "content_type": "extracted_insight",
+            "seed_topic_thesis": "Knowledge and myth solve different problems, and organizations fail when they confuse them.",
+            "status": "prepared",
+            "reason": null,
+            "error": null,
+            "details": null
+          }
+        ],
+        "package": {
+          "version": 1,
+          "prepared_at": "2026-12-11T15:14:48.905Z",
+          "history_fingerprint": "d02c4080f9fb0855ba21cc5bab0fcb7e0dd48b4b0a813562c532f840f8d18e20",
+          "payload": {
+            "item_id": "739c8bd4133f",
+            "scheduled_at": "2026-12-11T13:30:00.000Z",
+            "content_type": "extracted_insight",
+            "pillar": "Extracted Insights",
+            "topic_thesis": "Every autonomous agent permission should expire with the doctrine that justified it, because reliable execution from a stale map creates systematic error.",
+            "angle": "Shift AI governance from permanent access levels to doctrine-linked permission leases. Autonomy must be revalidated when the underlying diagnosis, tradeoffs, or constraints change.",
+            "hook": "An agent’s permission should die when the doctrine that justified it dies.",
+            "body_text": "An agent’s permission should die when the doctrine that justified it dies.\n\nDoctrine is strategy made executable: the current diagnosis, tradeoffs, kill criteria, decision rights, and escalation conditions. It has a half-life. Most access systems ignore that. Once autonomy is granted, it persists until someone remembers to revoke it.\n\nA pricing agent can execute perfectly from last quarter’s growth doctrine even after the constraint shifts to margin. Nothing “breaks.” The agent remains reliable. That is precisely the danger: a stale map now produces systematic error at machine speed.\n\nEvery autonomous permission should be tied to a doctrine version and revalidated when the underlying diagnosis changes. Permanent access levels are not governance. They are deferred accountability.",
+            "footer_text": "The Dionysus Program argues that the real scoreboard is epimetabolic rate: how fast you turn error into better structure without burning people. The book is free. dionysusprogram.com",
+            "footer_index": 8,
+            "footer_divider": "---",
+            "final_text": "An agent’s permission should die when the doctrine that justified it dies.\n\nDoctrine is strategy made executable: the current diagnosis, tradeoffs, kill criteria, decision rights, and escalation conditions. It has a half-life. Most access systems ignore that. Once autonomy is granted, it persists until someone remembers to revoke it.\n\nA pricing agent can execute perfectly from last quarter’s growth doctrine even after the constraint shifts to margin. Nothing “breaks.” The agent remains reliable. That is precisely the danger: a stale map now produces systematic error at machine speed.\n\nEvery autonomous permission should be tied to a doctrine version and revalidated when the underlying diagnosis changes. Permanent access levels are not governance. They are deferred accountability.\n\n---\n\nThe Dionysus Program argues that the real scoreboard is epimetabolic rate: how fast you turn error into better structure without burning people. The book is free. dionysusprogram.com",
+            "winning_candidate_id": "bf66050e6192",
+            "winning_score": 8.9,
+            "source_refs": [],
+            "research_bundle_id": null,
+            "timely_subject": null
+          },
+          "prepared_note": {
+            "body": "An agent’s permission should die when the doctrine that justified it dies.\n\nDoctrine is strategy made executable: the current diagnosis, tradeoffs, kill criteria, decision rights, and escalation conditions. It has a half-life. Most access systems ignore that. Once autonomy is granted, it persists until someone remembers to revoke it.\n\nA pricing agent can execute perfectly from last quarter’s growth doctrine even after the constraint shifts to margin. Nothing “breaks.” The agent remains reliable. That is precisely the danger: a stale map now produces systematic error at machine speed.\n\nEvery autonomous permission should be tied to a doctrine version and revalidated when the underlying diagnosis changes. Permanent access levels are not governance. They are deferred accountability.",
+            "sourceMode": "canonical_package"
+          },
+          "x_preflight": {
+            "status": "dry_run",
+            "reason": null,
+            "payload": {
+              "source_channel": "linkedin",
+              "source_final_text_hash": "ec4b06a311ab4f86bfcccda394de51f00a205e653d8892272c5b6ab2f71f908f",
+              "source_winning_candidate_id": "bf66050e6192",
+              "text": "Autonomous permissions need expiration dates.\n\nStrategy changes while access persists. A permission without a doctrine version is an old decision still spending company money.",
+              "winning_candidate_id": "8a173825b6f2",
+              "winning_score": 8.8
+            },
+            "winnerCandidate": {
+              "id": "8a173825b6f2",
+              "writer_model": "gpt-5.6-sol",
+              "prompt_variant": "sharp_claim",
+              "post_text": "Autonomous permissions need expiration dates.\n\nStrategy changes while access persists. A permission without a doctrine version is an old decision still spending company money.",
+              "self_notes": "Leads with the core governance claim and lands on a concrete financial consequence."
+            },
+            "winnerScore": {
+              "id": "42633661cd09",
+              "candidate_id": "8a173825b6f2",
+              "clarity_score": 9.3,
+              "compression_score": 9.5,
+              "diagnostic_score": 8.7,
+              "anti_cheese_score": 8.8,
+              "x_fit_score": 9.2,
+              "novelty_score": 8.2,
+              "engagement_score": 8,
+              "overall_score": 8.8,
+              "pass": true,
+              "pass_fail_reasons": [
+                "Direct, compact, and centered on the fresh permission-expiry claim.",
+                "The final sentence turns an abstract governance problem into a concrete financial consequence.",
+                "Avoids the recently used pricing-dashboard scene."
+              ]
+            }
+          },
+          "winner_candidate": {
+            "id": "bf66050e6192",
+            "writer_model": "gpt-5.6-sol",
+            "prompt_variant": "hook_forward",
+            "post_text": "An agent’s permission should die when the doctrine that justified it dies.\n\nDoctrine is strategy made executable: the current diagnosis, tradeoffs, kill criteria, decision rights, and escalation conditions. It has a half-life. Most access systems ignore that. Once autonomy is granted, it persists until someone remembers to revoke it.\n\nA pricing agent can execute perfectly from last quarter’s growth doctrine even after the constraint shifts to margin. Nothing “breaks.” The agent remains reliable. That is precisely the danger: a stale map now produces systematic error at machine speed.\n\nEvery autonomous permission should be tied to a doctrine version and revalidated when the underlying diagnosis changes. Permanent access levels are not governance. They are deferred accountability.",
+            "self_notes": "Live candidate in hook_forward mode."
+          },
+          "winner_score": {
+            "id": "0470a6340bb7",
+            "candidate_id": "bf66050e6192",
+            "voice_score": 9.1,
+            "novelty_score": 8.4,
+            "engagement_score": 8.8,
+            "clarity_score": 9.3,
+            "risk_score": 1.4,
+            "citation_score": 9.2,
+            "linkedin_native_score": 9.1,
+            "overall_score": 8.9,
+            "pass": true,
+            "pass_fail_reasons": [
+              "Sharp opener states the governing principle immediately.",
+              "Concrete pricing example makes stale doctrine and systematic error legible.",
+              "Distinct from the recent Context Checksum post: this proposes doctrine-linked permission expiration rather than a pre-expansion alignment gate.",
+              "Concise, well grounded in the source, and ends with a hard governance implication.",
+              "No links, hashtags, emojis, unsupported claims, or length violations."
+            ]
+          },
+          "package_gate": {
+            "pass": true,
+            "attempted_candidates": 1,
+            "note_linkedin_novelty_score": 8.4,
+            "note_linkedin_engagement_score": 8.8,
+            "x_status": "dry_run",
+            "x_novelty_score": 8.2,
+            "x_engagement_score": 8
+          },
+          "selection_reason": "memory_safe_top_choice",
+          "research_bundle": null
+        }
+      },
+      "fallback": {
+        "attempt": 2,
+        "selected_at": "2026-12-11T15:12:25.261Z",
+        "from_content_type": "ritual_recipe",
+        "from_seed_topic_thesis": "The Weekly Crossing is a practical recurring ritual for metabolizing drift before it hardens."
+      },
+      "skip_reason": null
     }
   ]
 }
