@@ -12,20 +12,170 @@
       "weekday": "monday",
       "slot_type": "baseline",
       "status": "planned",
-      "content_type": "decoder_ring",
-      "pillar": "Decoder Ring",
-      "topic_thesis": "Epimetabolic Rate is the only scoreboard that really matters in periods of fast change.",
-      "seed_topic_thesis": "Epimetabolic Rate is the only scoreboard that really matters in periods of fast change.",
-      "idea_status": "pending",
-      "angle": "Do not summarize the news; diagnose the pattern underneath it.",
-      "hook": "Most people are misreading what this story is actually about. epimetabolic rate is the only scoreboard that really matters in periods of fast change.",
+      "content_type": "extracted_insight",
+      "pillar": "Extracted Insights",
+      "topic_thesis": "Autonomous agent permissions should expire when the doctrine version that authorized them becomes stale; otherwise yesterday’s strategy retains permanent power to act.",
+      "seed_topic_thesis": "Run Time and Ritual Time require different forms of accountability.",
+      "idea_status": "developed",
+      "angle": "Shift permissioning from a one-time capability decision to recurring authorization tied to a specific doctrine version, owner, and review cadence.",
+      "hook": "The most dangerous stale document is one that can still spend money.",
       "source_bundle_id": null,
       "timely_subject": null,
       "draft_ref": null,
       "winner_id": null,
       "risk_level": "low",
       "freshness_deadline": null,
-      "publish_payload": null
+      "publish_payload": null,
+      "novel_idea": {
+        "pass": true,
+        "topic_thesis": "Autonomous agent permissions should expire when the doctrine version that authorized them becomes stale; otherwise yesterday’s strategy retains permanent power to act.",
+        "angle": "Shift permissioning from a one-time capability decision to recurring authorization tied to a specific doctrine version, owner, and review cadence.",
+        "hook": "The most dangerous stale document is one that can still spend money.",
+        "argument_summary": "Agent permissions are justified by current doctrine, evaluations, stop conditions, and reality feedback—not capability alone. But doctrine has a half-life: its premises can age while an agent continues passing local task tests. If permissions persist independently of doctrine, the workflow can keep touching customers, money, production code, or commitments from an obsolete map, scaling coherent wrongness without obvious failure. Operators should bind each permission to the doctrine version that supports it and downgrade or pause autonomy when that doctrine expires, encounters contradiction, or loses an accountable owner. Previously earned autonomy must be re-earned when the governing map changes.",
+        "novelty_score": 9,
+        "closest_post_id": "019ff648-1a52-a05b-2c6a-0622be944bdc",
+        "novelty_rationale": "The closest post governs permission increases: no broader autonomy until humans and machines pass the same Context Checksum. This argument addresses a different failure mechanism and operator decision: permissions that were valid when granted can become dangerous later because doctrine ages while authority persists. The substantive delta is permission decay and reauthorization over time, not initial strategic alignment.",
+        "source_grounding": "The source defines doctrine half-life as how long doctrine remains valid, current, and understood. It requires versioned, owned doctrine plus permissions, evaluations, stop conditions, escalation triggers, blast-radius limits, and feedback paths. The Coherence Gate explicitly asks who is accountable if doctrine ages while an agent keeps acting, and the source warns that stale doctrine can make a system execute a false map confidently.",
+        "gate_version": 2,
+        "model": "gpt-5.6-sol",
+        "history_count": 98,
+        "history_fingerprint": "d02c4080f9fb0855ba21cc5bab0fcb7e0dd48b4b0a813562c532f840f8d18e20",
+        "developed_at": "2026-12-14T14:14:44.759Z"
+      },
+      "preparation": {
+        "status": "ready",
+        "prepared_at": "2026-12-14T14:16:03.255Z",
+        "history_fingerprint": "d02c4080f9fb0855ba21cc5bab0fcb7e0dd48b4b0a813562c532f840f8d18e20",
+        "attempts": [
+          {
+            "content_type": "decoder_ring",
+            "seed_topic_thesis": "Epimetabolic Rate is the only scoreboard that really matters in periods of fast change.",
+            "status": "failed",
+            "reason": "unexpected_error",
+            "error": "Gemini Deep Research create failed (404): {\"error\":{\"message\":\"The preview agent 'deep-research-pro-preview-12-2025' has been shut down. Please migrate your workloads to 'deep-research-preview-04-2026' instead.\",\"code\":\"not_found\"}}",
+            "details": null
+          },
+          {
+            "content_type": "extracted_insight",
+            "seed_topic_thesis": "Run Time and Ritual Time require different forms of accountability.",
+            "status": "prepared",
+            "reason": null,
+            "error": null,
+            "details": null
+          }
+        ],
+        "package": {
+          "version": 1,
+          "prepared_at": "2026-12-14T14:16:03.255Z",
+          "history_fingerprint": "d02c4080f9fb0855ba21cc5bab0fcb7e0dd48b4b0a813562c532f840f8d18e20",
+          "payload": {
+            "item_id": "4a248319aca6",
+            "scheduled_at": "2026-12-14T13:30:00.000Z",
+            "content_type": "extracted_insight",
+            "pillar": "Extracted Insights",
+            "topic_thesis": "Autonomous agent permissions should expire when the doctrine version that authorized them becomes stale; otherwise yesterday’s strategy retains permanent power to act.",
+            "angle": "Shift permissioning from a one-time capability decision to recurring authorization tied to a specific doctrine version, owner, and review cadence.",
+            "hook": "An agent acting on stale doctrine is yesterday’s strategy with today’s execution speed.",
+            "body_text": "An agent acting on stale doctrine is yesterday’s strategy with today’s execution speed.\n\nDoctrine has a half-life: the period in which its diagnosis, tradeoffs, and instructions remain valid. Yet most agent permissions survive long after that window closes.\n\nA customer-facing agent may be authorized to issue credits under doctrine version 12. Strategy changes. Incentives move. The permission remains. The agent keeps acting coherently—from a map the organization no longer believes.\n\nAuthorization should therefore be recurring, not permanent. Every permission should bind to a specific doctrine version, a named owner, and a review cadence. When that doctrine expires, the permission falls back until someone deliberately renews it.\n\nOtherwise, strategy updates in the meeting while yesterday’s strategy keeps operating in production.",
+            "footer_text": "If your organization can break meanings faster than it can remake them, the bottleneck is not technical. It is cultural. The Dionysus Program is a free operating system for that bottleneck. dionysusprogram.com",
+            "footer_index": 2,
+            "footer_divider": "---",
+            "final_text": "An agent acting on stale doctrine is yesterday’s strategy with today’s execution speed.\n\nDoctrine has a half-life: the period in which its diagnosis, tradeoffs, and instructions remain valid. Yet most agent permissions survive long after that window closes.\n\nA customer-facing agent may be authorized to issue credits under doctrine version 12. Strategy changes. Incentives move. The permission remains. The agent keeps acting coherently—from a map the organization no longer believes.\n\nAuthorization should therefore be recurring, not permanent. Every permission should bind to a specific doctrine version, a named owner, and a review cadence. When that doctrine expires, the permission falls back until someone deliberately renews it.\n\nOtherwise, strategy updates in the meeting while yesterday’s strategy keeps operating in production.\n\n---\n\nIf your organization can break meanings faster than it can remake them, the bottleneck is not technical. It is cultural. The Dionysus Program is a free operating system for that bottleneck. dionysusprogram.com",
+            "winning_candidate_id": "62fe9fd97f83",
+            "winning_score": 8.9,
+            "source_refs": [],
+            "research_bundle_id": null,
+            "timely_subject": null
+          },
+          "prepared_note": {
+            "body": "An agent acting on stale doctrine is yesterday’s strategy with today’s execution speed.\n\nDoctrine has a half-life: the period in which its diagnosis, tradeoffs, and instructions remain valid. Yet most agent permissions survive long after that window closes.\n\nA customer-facing agent may be authorized to issue credits under doctrine version 12. Strategy changes. Incentives move. The permission remains. The agent keeps acting coherently—from a map the organization no longer believes.\n\nAuthorization should therefore be recurring, not permanent. Every permission should bind to a specific doctrine version, a named owner, and a review cadence. When that doctrine expires, the permission falls back until someone deliberately renews it.\n\nOtherwise, strategy updates in the meeting while yesterday’s strategy keeps operating in production.",
+            "sourceMode": "canonical_package"
+          },
+          "x_preflight": {
+            "status": "dry_run",
+            "reason": null,
+            "payload": {
+              "source_channel": "linkedin",
+              "source_final_text_hash": "478c151038601c16b1799617b990f87e1076c65eefa73f28df9e6b759dc68810",
+              "source_winning_candidate_id": "62fe9fd97f83",
+              "text": "Companies rotate passwords every 90 days, then let an agent’s commercial authority run indefinitely.\n\nCredentials answer whether the agent may enter. They do not answer whether the company still endorses what it will do once inside.\n\nStrategy needs an expiry date too.",
+              "winning_candidate_id": "80e065db7e6d",
+              "winning_score": 8.6
+            },
+            "winnerCandidate": {
+              "id": "80e065db7e6d",
+              "writer_model": "gpt-5.6-sol",
+              "prompt_variant": "surprising_contrast",
+              "post_text": "Companies rotate passwords every 90 days, then let an agent’s commercial authority run indefinitely.\n\nCredentials answer whether the agent may enter. They do not answer whether the company still endorses what it will do once inside.\n\nStrategy needs an expiry date too.",
+              "self_notes": "Contrasts mature security hygiene with neglected strategic authorization."
+            },
+            "winnerScore": {
+              "id": "a43ac3c09e53",
+              "candidate_id": "80e065db7e6d",
+              "clarity_score": 8.9,
+              "compression_score": 8.6,
+              "diagnostic_score": 8.7,
+              "anti_cheese_score": 8.5,
+              "x_fit_score": 9,
+              "novelty_score": 8.7,
+              "engagement_score": 8.4,
+              "overall_score": 8.6,
+              "pass": true,
+              "pass_fail_reasons": [
+                "Pass: the password-rotation contrast is concrete, fresh, and immediately legible.",
+                "Cleanly distinguishes system access from continuing strategic endorsement.",
+                "The final sentence is slightly slogan-like, but the analogy earns it."
+              ]
+            }
+          },
+          "winner_candidate": {
+            "id": "62fe9fd97f83",
+            "writer_model": "gpt-5.6-sol",
+            "prompt_variant": "hook_forward",
+            "post_text": "An agent acting on stale doctrine is yesterday’s strategy with today’s execution speed.\n\nDoctrine has a half-life: the period in which its diagnosis, tradeoffs, and instructions remain valid. Yet most agent permissions survive long after that window closes.\n\nA customer-facing agent may be authorized to issue credits under doctrine version 12. Strategy changes. Incentives move. The permission remains. The agent keeps acting coherently—from a map the organization no longer believes.\n\nAuthorization should therefore be recurring, not permanent. Every permission should bind to a specific doctrine version, a named owner, and a review cadence. When that doctrine expires, the permission falls back until someone deliberately renews it.\n\nOtherwise, strategy updates in the meeting while yesterday’s strategy keeps operating in production.",
+            "self_notes": "Live candidate in hook_forward mode."
+          },
+          "winner_score": {
+            "id": "e58c7c1c2195",
+            "candidate_id": "62fe9fd97f83",
+            "voice_score": 9,
+            "novelty_score": 8.4,
+            "engagement_score": 8.9,
+            "clarity_score": 9.3,
+            "risk_score": 9.5,
+            "citation_score": 8.8,
+            "linkedin_native_score": 9.1,
+            "overall_score": 8.9,
+            "pass": true,
+            "pass_fail_reasons": [
+              "Strong, substantive opener immediately connects stale doctrine to accelerated execution.",
+              "The customer-credit example makes the governance failure concrete without padding the post.",
+              "Clearly distinguishes recurring authorization from one-time permissioning and specifies doctrine version, owner, and review cadence.",
+              "Sharp ending shows the operational consequence without repeating the thesis.",
+              "Distinct enough from the recent Context Checksum post because it introduces automatic permission expiry rather than another pre-expansion alignment gate.",
+              "Within length and formatting limits; no emojis, hashtags, links, unsupported claims, or promotional close."
+            ]
+          },
+          "package_gate": {
+            "pass": true,
+            "attempted_candidates": 1,
+            "note_linkedin_novelty_score": 8.4,
+            "note_linkedin_engagement_score": 8.9,
+            "x_status": "dry_run",
+            "x_novelty_score": 8.7,
+            "x_engagement_score": 8.4
+          },
+          "selection_reason": "memory_safe_top_choice",
+          "research_bundle": null
+        }
+      },
+      "fallback": {
+        "attempt": 1,
+        "selected_at": "2026-12-14T14:14:24.092Z",
+        "from_content_type": "decoder_ring",
+        "from_seed_topic_thesis": "Epimetabolic Rate is the only scoreboard that really matters in periods of fast change."
+      },
+      "skip_reason": null
     },
     {
       "id": "342382115ccc",
