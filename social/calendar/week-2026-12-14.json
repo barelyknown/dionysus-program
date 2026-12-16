@@ -188,18 +188,154 @@
       "status": "planned",
       "content_type": "extracted_insight",
       "pillar": "Extracted Insights",
-      "topic_thesis": "Run Time and Ritual Time require different forms of accountability.",
+      "topic_thesis": "Autonomous permissions should expire on the same clock as the doctrine that justified them, because faithful execution becomes dangerous once the governing map goes stale.",
       "seed_topic_thesis": "Run Time and Ritual Time require different forms of accountability.",
-      "idea_status": "pending",
-      "angle": "Name the concept, explain it plainly, and show why it matters now.",
-      "hook": "The mistake leaders keep making is thinking run time and ritual time require different forms of accountability.",
+      "idea_status": "developed",
+      "angle": "Turn doctrine half-life into a temporal control on autonomy: permission should continue only while the underlying doctrine remains current, owned, evaluated, and connected to feedback from the boundary of consequence.",
+      "hook": "The agent may still be executing perfectly. The strategy it was authorized to execute may already be dead.",
       "source_bundle_id": null,
       "timely_subject": null,
       "draft_ref": null,
       "winner_id": null,
       "risk_level": "low",
       "freshness_deadline": null,
-      "publish_payload": null
+      "publish_payload": null,
+      "preparation": {
+        "status": "ready",
+        "prepared_at": "2026-12-16T11:47:26.493Z",
+        "history_fingerprint": "d02c4080f9fb0855ba21cc5bab0fcb7e0dd48b4b0a813562c532f840f8d18e20",
+        "attempts": [
+          {
+            "content_type": "extracted_insight",
+            "seed_topic_thesis": "Run Time and Ritual Time require different forms of accountability.",
+            "status": "prepared",
+            "reason": null,
+            "error": null,
+            "details": null
+          }
+        ],
+        "package": {
+          "version": 1,
+          "prepared_at": "2026-12-16T11:47:26.493Z",
+          "history_fingerprint": "d02c4080f9fb0855ba21cc5bab0fcb7e0dd48b4b0a813562c532f840f8d18e20",
+          "payload": {
+            "item_id": "342382115ccc",
+            "scheduled_at": "2026-12-16T13:30:00.000Z",
+            "content_type": "extracted_insight",
+            "pillar": "Extracted Insights",
+            "topic_thesis": "Autonomous permissions should expire on the same clock as the doctrine that justified them, because faithful execution becomes dangerous once the governing map goes stale.",
+            "angle": "Turn doctrine half-life into a temporal control on autonomy: permission should continue only while the underlying doctrine remains current, owned, evaluated, and connected to feedback from the boundary of consequence.",
+            "hook": "An agent can follow the rules perfectly and still become dangerous overnight.",
+            "body_text": "An agent can follow the rules perfectly and still become dangerous overnight.\n\nDoctrine Half-Life is how long doctrine remains valid, current, and understood before drift or world-change makes it stale. Autonomous permissions should not outlive that clock.\n\nImagine a pricing agent authorized to discount within a defined band. The permission was sound when the doctrine reflected current margins and customer commitments. Then costs move, the map ages, and the agent keeps executing faithfully. Nothing “breaks.” It simply scales yesterday’s judgment into today’s obligations.\n\nAutonomy cannot be a one-time grant. It should renew only while doctrine is versioned, owned, evaluated, and receiving contradiction from the boundary of consequence—the customers, markets, and operations that reveal whether the map still holds.\n\nIf the doctrine expires, the permission expires. Otherwise faithful execution becomes the fastest way to institutionalize a stale premise.",
+            "footer_text": "The world is not going to slow down for us. The Dionysus Program is a free set of rites for becoming the kind of people who can keep up — without becoming less human. dionysusprogram.com",
+            "footer_index": 19,
+            "footer_divider": "---",
+            "final_text": "An agent can follow the rules perfectly and still become dangerous overnight.\n\nDoctrine Half-Life is how long doctrine remains valid, current, and understood before drift or world-change makes it stale. Autonomous permissions should not outlive that clock.\n\nImagine a pricing agent authorized to discount within a defined band. The permission was sound when the doctrine reflected current margins and customer commitments. Then costs move, the map ages, and the agent keeps executing faithfully. Nothing “breaks.” It simply scales yesterday’s judgment into today’s obligations.\n\nAutonomy cannot be a one-time grant. It should renew only while doctrine is versioned, owned, evaluated, and receiving contradiction from the boundary of consequence—the customers, markets, and operations that reveal whether the map still holds.\n\nIf the doctrine expires, the permission expires. Otherwise faithful execution becomes the fastest way to institutionalize a stale premise.\n\n---\n\nThe world is not going to slow down for us. The Dionysus Program is a free set of rites for becoming the kind of people who can keep up — without becoming less human. dionysusprogram.com",
+            "winning_candidate_id": "07ac97ef2f29",
+            "winning_score": 8.9,
+            "source_refs": [],
+            "research_bundle_id": null,
+            "timely_subject": null
+          },
+          "prepared_note": {
+            "body": "An agent can follow the rules perfectly and still become dangerous overnight.\n\nDoctrine Half-Life is how long doctrine remains valid, current, and understood before drift or world-change makes it stale. Autonomous permissions should not outlive that clock.\n\nImagine a pricing agent authorized to discount within a defined band. The permission was sound when the doctrine reflected current margins and customer commitments. Then costs move, the map ages, and the agent keeps executing faithfully. Nothing “breaks.” It simply scales yesterday’s judgment into today’s obligations.\n\nAutonomy cannot be a one-time grant. It should renew only while doctrine is versioned, owned, evaluated, and receiving contradiction from the boundary of consequence—the customers, markets, and operations that reveal whether the map still holds.\n\nIf the doctrine expires, the permission expires. Otherwise faithful execution becomes the fastest way to institutionalize a stale premise.",
+            "sourceMode": "canonical_package"
+          },
+          "x_preflight": {
+            "status": "dry_run",
+            "reason": null,
+            "payload": {
+              "source_channel": "linkedin",
+              "source_final_text_hash": "91c30571b6b55c3b94a41c932ae1317a22f3f94c54bf3d638c9ec1172d4f48df",
+              "source_winning_candidate_id": "07ac97ef2f29",
+              "text": "We rotate API keys and leave business judgment immortal.\n\nA key may expire every 90 days. An agent’s authority to price, refund, hire, or commit can survive long after its assumptions. The more consequential clock is attached to the judgment.",
+              "winning_candidate_id": "68745097a646",
+              "winning_score": 8.5
+            },
+            "winnerCandidate": {
+              "id": "68745097a646",
+              "writer_model": "gpt-5.6-sol",
+              "prompt_variant": "surprising_contrast",
+              "post_text": "We rotate API keys and leave business judgment immortal.\n\nA key may expire every 90 days. An agent’s authority to price, refund, hire, or commit can survive long after its assumptions. The more consequential clock is attached to the judgment.",
+              "self_notes": "Contrasts mature credential expiry with neglected expiry of business authority."
+            },
+            "winnerScore": {
+              "id": "00c5eefbb80c",
+              "candidate_id": "68745097a646",
+              "clarity_score": 9,
+              "compression_score": 9,
+              "diagnostic_score": 8.2,
+              "anti_cheese_score": 8.4,
+              "x_fit_score": 9.1,
+              "novelty_score": 8.6,
+              "engagement_score": 8.5,
+              "overall_score": 8.5,
+              "pass": true,
+              "pass_fail_reasons": [
+                "Fresh, concrete contrast between credential expiry and unbounded business authority.",
+                "The examples make “judgment” operational rather than philosophical.",
+                "“Business judgment immortal” is slightly showy, but the comparison earns it and the landing is clean."
+              ]
+            }
+          },
+          "winner_candidate": {
+            "id": "07ac97ef2f29",
+            "writer_model": "gpt-5.6-sol",
+            "prompt_variant": "diagnosis_forward",
+            "post_text": "An agent can follow the rules perfectly and still become dangerous overnight.\n\nDoctrine Half-Life is how long doctrine remains valid, current, and understood before drift or world-change makes it stale. Autonomous permissions should not outlive that clock.\n\nImagine a pricing agent authorized to discount within a defined band. The permission was sound when the doctrine reflected current margins and customer commitments. Then costs move, the map ages, and the agent keeps executing faithfully. Nothing “breaks.” It simply scales yesterday’s judgment into today’s obligations.\n\nAutonomy cannot be a one-time grant. It should renew only while doctrine is versioned, owned, evaluated, and receiving contradiction from the boundary of consequence—the customers, markets, and operations that reveal whether the map still holds.\n\nIf the doctrine expires, the permission expires. Otherwise faithful execution becomes the fastest way to institutionalize a stale premise.",
+            "self_notes": "Live candidate in diagnosis_forward mode."
+          },
+          "winner_score": {
+            "id": "46351b1d76f8",
+            "candidate_id": "07ac97ef2f29",
+            "voice_score": 9,
+            "novelty_score": 8.4,
+            "engagement_score": 9,
+            "clarity_score": 9.3,
+            "risk_score": 1.3,
+            "citation_score": 9.1,
+            "linkedin_native_score": 9,
+            "overall_score": 8.9,
+            "pass": true,
+            "pass_fail_reasons": [
+              "Strong opener names a credible failure mode immediately.",
+              "The pricing-agent example makes doctrine decay and its human consequence concrete without padding.",
+              "Sustains one thesis: autonomous permission must expire with the doctrine supporting it.",
+              "Concise, source-grounded, and compliant with the no-link, no-hashtag, no-emoji policy.",
+              "The ending is direct and operational rather than promotional or soft.",
+              "Related to recent posts on stale doctrine and agent permissions, but adds a distinct temporal renewal mechanism rather than repeating their claims."
+            ]
+          },
+          "package_gate": {
+            "pass": true,
+            "attempted_candidates": 1,
+            "note_linkedin_novelty_score": 8.4,
+            "note_linkedin_engagement_score": 9,
+            "x_status": "dry_run",
+            "x_novelty_score": 8.6,
+            "x_engagement_score": 8.5
+          },
+          "selection_reason": "memory_safe_top_choice",
+          "research_bundle": null
+        }
+      },
+      "novel_idea": {
+        "pass": true,
+        "topic_thesis": "Autonomous permissions should expire on the same clock as the doctrine that justified them, because faithful execution becomes dangerous once the governing map goes stale.",
+        "angle": "Turn doctrine half-life into a temporal control on autonomy: permission should continue only while the underlying doctrine remains current, owned, evaluated, and connected to feedback from the boundary of consequence.",
+        "hook": "The agent may still be executing perfectly. The strategy it was authorized to execute may already be dead.",
+        "argument_summary": "Autonomous permission is granted under a particular doctrine, but doctrine loses validity as conditions, commitments, and organizational knowledge change. Agent fidelity does not detect this decay; it can instead scale an obsolete premise with perfect consistency. The operator consequence is that permission cannot be treated as permanent. Its duration should be tied to doctrine half-life, with an accountable owner and reality feedback required before continued operation. This differs from checking alignment before increasing permissions: it governs what happens after approval, when yesterday’s coherent authorization becomes today’s automated drift.",
+        "novelty_score": 9,
+        "closest_post_id": "019fdc80-e965-6767-99db-1cc01935d3ab",
+        "novelty_rationale": "The closest post diagnoses Coherent Wrongness: false doctrine can be executed faithfully at machine speed. This argument adds a distinct causal mechanism and operator decision. Doctrine can become dangerous through ordinary aging after a valid approval, so autonomous permission needs a time boundary linked to doctrine half-life. The prior post prescribes tracing reality feedback; this thesis prescribes expiring or revalidating authority before stale doctrine keeps acting.",
+        "source_grounding": "The source defines doctrine half-life as how long doctrine remains valid, current, and understood before drift or world change makes it stale. It requires agents to operate from current doctrine with permissions, evaluations, stop conditions, escalation triggers, and feedback paths. The Readiness Gate explicitly asks who is accountable if doctrine ages while an agent keeps acting. The Ashby material states that stale doctrine can be worse than none because a false model regulates confidently, while Appendix B requires permission tiers, doctrine update loops, Actor feedback, and deletion of obsolete workflows.",
+        "gate_version": 2,
+        "model": "gpt-5.6-sol",
+        "history_count": 98,
+        "history_fingerprint": "d02c4080f9fb0855ba21cc5bab0fcb7e0dd48b4b0a813562c532f840f8d18e20",
+        "developed_at": "2026-12-16T11:46:12.767Z"
+      },
+      "skip_reason": null
     },
     {
       "id": "860b788fcb91",
