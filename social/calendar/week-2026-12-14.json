@@ -346,20 +346,170 @@
       "weekday": "friday",
       "slot_type": "baseline",
       "status": "planned",
-      "content_type": "ritual_recipe",
-      "pillar": "Ritual Recipes",
-      "topic_thesis": "The Weekly Crossing is a practical recurring ritual for metabolizing drift before it hardens.",
-      "seed_topic_thesis": "The Weekly Crossing is a practical recurring ritual for metabolizing drift before it hardens.",
-      "idea_status": "pending",
-      "angle": "Start with a recurring problem and end with a usable move.",
-      "hook": "If your team keeps repeating the same failure, stop adding process. the weekly crossing is a practical recurring ritual for metabolizing drift before it hardens.",
+      "content_type": "extracted_insight",
+      "pillar": "Extracted Insights",
+      "topic_thesis": "Autonomous permissions should expire with their governing doctrine, because an unchanged agent becomes unsafe when its premises age.",
+      "seed_topic_thesis": "Run Time and Ritual Time require different forms of accountability.",
+      "idea_status": "developed",
+      "angle": "Shift agent governance from one-time capability approval to time-bounded authority: every autonomous workflow inherits the half-life of the doctrine authorizing it and must fall back to narrower permissions when that doctrine is no longer current.",
+      "hook": "The agent passed every evaluation last month. The doctrine it follows expired last week.",
       "source_bundle_id": null,
       "timely_subject": null,
       "draft_ref": null,
       "winner_id": null,
       "risk_level": "low",
       "freshness_deadline": null,
-      "publish_payload": null
+      "publish_payload": null,
+      "novel_idea": {
+        "pass": true,
+        "topic_thesis": "Autonomous permissions should expire with their governing doctrine, because an unchanged agent becomes unsafe when its premises age.",
+        "angle": "Shift agent governance from one-time capability approval to time-bounded authority: every autonomous workflow inherits the half-life of the doctrine authorizing it and must fall back to narrower permissions when that doctrine is no longer current.",
+        "hook": "The agent passed every evaluation last month. The doctrine it follows expired last week.",
+        "argument_summary": "Organizations commonly treat permission as durable once an agent proves capable. But bounded agency requires more than technical competence: it requires current doctrine, explicit permissions, evaluations, stop conditions, and reality feedback. Doctrine has a half-life as markets, commitments, incentives, and operating facts change. When the map ages but permissions remain fixed, an agent can keep executing faithfully while becoming strategically unsafe—without any model, prompt, or workflow visibly breaking. Therefore authority should be coupled to doctrine freshness: assign an owner and update cadence, define what would invalidate the doctrine, and reduce or suspend autonomous permissions when that validation lapses. This differs from merely checking alignment before increasing access; it treats permission decay as a continuing control against silent doctrinal rot.",
+        "novelty_score": 9,
+        "closest_post_id": "019ff648-1a52-a05b-2c6a-0622be944bdc",
+        "novelty_rationale": "The closest post argues that broader permissions require humans and machines to pass the same Context Checksum. This argument addresses a different causal mechanism and operator decision: alignment can be genuine at approval time and still become dangerous later because doctrine ages. The substantive delta is from a pre-expansion alignment gate to time-bounded authority linked to doctrine freshness, including permission reduction when the governing map expires.",
+        "source_grounding": "The source defines Doctrine Half-Life as how long doctrine remains valid, current, and understood before drift or world-change makes it stale. It defines bounded agency as action inside current doctrine, permissions, evaluations, stop conditions, and feedback paths; warns that doctrine rot occurs when doctrine is no longer current, trusted, or used; asks who is accountable if doctrine ages while an agent keeps acting; and states that permissions should rise only as doctrine, evaluations, and Actor feedback mature. Appendix B also requires doctrine versioning, ownership, update cadence, permission levels, and deletion of stale prompts and workflows.",
+        "gate_version": 2,
+        "model": "gpt-5.6-sol",
+        "history_count": 98,
+        "history_fingerprint": "d02c4080f9fb0855ba21cc5bab0fcb7e0dd48b4b0a813562c532f840f8d18e20",
+        "developed_at": "2026-12-18T05:29:13.803Z"
+      },
+      "preparation": {
+        "status": "ready",
+        "prepared_at": "2026-12-18T05:30:25.391Z",
+        "history_fingerprint": "d02c4080f9fb0855ba21cc5bab0fcb7e0dd48b4b0a813562c532f840f8d18e20",
+        "attempts": [
+          {
+            "content_type": "ritual_recipe",
+            "seed_topic_thesis": "The Weekly Crossing is a practical recurring ritual for metabolizing drift before it hardens.",
+            "status": "failed",
+            "reason": "unexpected_error",
+            "error": "Unterminated string in JSON at position 828",
+            "details": null
+          },
+          {
+            "content_type": "extracted_insight",
+            "seed_topic_thesis": "Run Time and Ritual Time require different forms of accountability.",
+            "status": "prepared",
+            "reason": null,
+            "error": null,
+            "details": null
+          }
+        ],
+        "package": {
+          "version": 1,
+          "prepared_at": "2026-12-18T05:30:25.391Z",
+          "history_fingerprint": "d02c4080f9fb0855ba21cc5bab0fcb7e0dd48b4b0a813562c532f840f8d18e20",
+          "payload": {
+            "item_id": "860b788fcb91",
+            "scheduled_at": "2026-12-18T13:30:00.000Z",
+            "content_type": "extracted_insight",
+            "pillar": "Extracted Insights",
+            "topic_thesis": "Autonomous permissions should expire with their governing doctrine, because an unchanged agent becomes unsafe when its premises age.",
+            "angle": "Shift agent governance from one-time capability approval to time-bounded authority: every autonomous workflow inherits the half-life of the doctrine authorizing it and must fall back to narrower permissions when that doctrine is no longer current.",
+            "hook": "An autonomous agent can remain perfectly obedient and become more dangerous every day.",
+            "body_text": "An autonomous agent can remain perfectly obedient and become more dangerous every day.\n\nDoctrine Half-Life is how long its governing premises remain valid, current, and understood. Permissions should inherit that half-life.\n\nIf a customer-refund agent was authorized under last quarter’s pricing doctrine, it should not keep issuing credits simply because nobody revoked access. When that doctrine expires, the workflow should fall back from autonomous external action to draft-only or suggest-only until the doctrine is revalidated.\n\nStale doctrine is worse than none because a false model regulates confidently. The agent has not drifted. Its premises have aged.\n\nOne-time capability approval is not governance. Authority should expire with the doctrine that granted it.",
+            "footer_text": "The Dionysus Program is a free book about what happens when knowledge moves faster than identity. It is not theory. It is survival equipment. dionysusprogram.com",
+            "footer_index": 13,
+            "footer_divider": "---",
+            "final_text": "An autonomous agent can remain perfectly obedient and become more dangerous every day.\n\nDoctrine Half-Life is how long its governing premises remain valid, current, and understood. Permissions should inherit that half-life.\n\nIf a customer-refund agent was authorized under last quarter’s pricing doctrine, it should not keep issuing credits simply because nobody revoked access. When that doctrine expires, the workflow should fall back from autonomous external action to draft-only or suggest-only until the doctrine is revalidated.\n\nStale doctrine is worse than none because a false model regulates confidently. The agent has not drifted. Its premises have aged.\n\nOne-time capability approval is not governance. Authority should expire with the doctrine that granted it.\n\n---\n\nThe Dionysus Program is a free book about what happens when knowledge moves faster than identity. It is not theory. It is survival equipment. dionysusprogram.com",
+            "winning_candidate_id": "0c5c1e0043c0",
+            "winning_score": 9,
+            "source_refs": [],
+            "research_bundle_id": null,
+            "timely_subject": null
+          },
+          "prepared_note": {
+            "body": "An autonomous agent can remain perfectly obedient and become more dangerous every day.\n\nDoctrine Half-Life is how long its governing premises remain valid, current, and understood. Permissions should inherit that half-life.\n\nIf a customer-refund agent was authorized under last quarter’s pricing doctrine, it should not keep issuing credits simply because nobody revoked access. When that doctrine expires, the workflow should fall back from autonomous external action to draft-only or suggest-only until the doctrine is revalidated.\n\nStale doctrine is worse than none because a false model regulates confidently. The agent has not drifted. Its premises have aged.\n\nOne-time capability approval is not governance. Authority should expire with the doctrine that granted it.",
+            "sourceMode": "canonical_package"
+          },
+          "x_preflight": {
+            "status": "dry_run",
+            "reason": null,
+            "payload": {
+              "source_channel": "linkedin",
+              "source_final_text_hash": "732428d8024ca6528df95cf654a1044728ea6f70823fd6590440732d61da817e",
+              "source_winning_candidate_id": "0c5c1e0043c0",
+              "text": "Companies schedule credential reviews and leave premises untouched.\n\nBut an agent can have the right identity, the right scope, and the wrong governing reality. Access should expire when the doctrine behind it does—even if every security check stays green.",
+              "winning_candidate_id": "8d089d153bc6",
+              "winning_score": 8.5
+            },
+            "winnerCandidate": {
+              "id": "8d089d153bc6",
+              "writer_model": "gpt-5.6-sol",
+              "prompt_variant": "surprising_contrast",
+              "post_text": "Companies schedule credential reviews and leave premises untouched.\n\nBut an agent can have the right identity, the right scope, and the wrong governing reality. Access should expire when the doctrine behind it does—even if every security check stays green.",
+              "self_notes": "Contrasts mature access controls with neglected premise validity."
+            },
+            "winnerScore": {
+              "id": "1985e0a835f3",
+              "candidate_id": "8d089d153bc6",
+              "clarity_score": 8.8,
+              "compression_score": 8.9,
+              "diagnostic_score": 9.1,
+              "anti_cheese_score": 8.5,
+              "x_fit_score": 8.7,
+              "novelty_score": 8.4,
+              "engagement_score": 7.8,
+              "overall_score": 8.5,
+              "pass": true,
+              "pass_fail_reasons": [
+                "Fresh security-governance contrast: credential validity versus premise validity.",
+                "“Every security check stays green” supplies a concrete operational tell.",
+                "Compact diagnosis with a clean, specific control."
+              ]
+            }
+          },
+          "winner_candidate": {
+            "id": "0c5c1e0043c0",
+            "writer_model": "gpt-5.6-sol",
+            "prompt_variant": "hook_forward",
+            "post_text": "An autonomous agent can remain perfectly obedient and become more dangerous every day.\n\nDoctrine Half-Life is how long its governing premises remain valid, current, and understood. Permissions should inherit that half-life.\n\nIf a customer-refund agent was authorized under last quarter’s pricing doctrine, it should not keep issuing credits simply because nobody revoked access. When that doctrine expires, the workflow should fall back from autonomous external action to draft-only or suggest-only until the doctrine is revalidated.\n\nStale doctrine is worse than none because a false model regulates confidently. The agent has not drifted. Its premises have aged.\n\nOne-time capability approval is not governance. Authority should expire with the doctrine that granted it.",
+            "self_notes": "Live candidate in hook_forward mode."
+          },
+          "winner_score": {
+            "id": "16eef7b19f57",
+            "candidate_id": "0c5c1e0043c0",
+            "voice_score": 9.2,
+            "novelty_score": 8.5,
+            "engagement_score": 9.1,
+            "clarity_score": 9.3,
+            "risk_score": 1.2,
+            "citation_score": 8.8,
+            "linkedin_native_score": 9.1,
+            "overall_score": 9,
+            "pass": true,
+            "pass_fail_reasons": [
+              "Strong opener creates immediate tension through the distinction between unchanged behavior and increasing danger.",
+              "Concrete refund-agent example makes the governance failure operational rather than abstract.",
+              "Explains one concept cleanly and ends with a sharp, actionable implication.",
+              "Distinct from the recent Context Checksum post: this governs authority over time rather than permission increases based on strategic alignment.",
+              "Grounded in the source concepts of Doctrine Half-Life, permission fallback, and stale doctrine.",
+              "Concise, within length limits, and compliant with the no-link, no-hashtag, and no-emoji policy."
+            ]
+          },
+          "package_gate": {
+            "pass": true,
+            "attempted_candidates": 1,
+            "note_linkedin_novelty_score": 8.5,
+            "note_linkedin_engagement_score": 9.1,
+            "x_status": "dry_run",
+            "x_novelty_score": 8.4,
+            "x_engagement_score": 7.8
+          },
+          "selection_reason": "memory_safe_top_choice",
+          "research_bundle": null
+        }
+      },
+      "fallback": {
+        "attempt": 1,
+        "selected_at": "2026-12-18T05:28:39.324Z",
+        "from_content_type": "ritual_recipe",
+        "from_seed_topic_thesis": "The Weekly Crossing is a practical recurring ritual for metabolizing drift before it hardens."
+      },
+      "skip_reason": null
     }
   ]
 }
