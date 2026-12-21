@@ -12,20 +12,179 @@
       "weekday": "monday",
       "slot_type": "baseline",
       "status": "planned",
-      "content_type": "decoder_ring",
-      "pillar": "Decoder Ring",
-      "topic_thesis": "Epimetabolic Rate is the only scoreboard that really matters in periods of fast change.",
-      "seed_topic_thesis": "Epimetabolic Rate is the only scoreboard that really matters in periods of fast change.",
-      "idea_status": "pending",
-      "angle": "Do not summarize the news; diagnose the pattern underneath it.",
-      "hook": "Most people are misreading what this story is actually about. epimetabolic rate is the only scoreboard that really matters in periods of fast change.",
+      "content_type": "extracted_insight",
+      "pillar": "Extracted Insights",
+      "topic_thesis": "Autonomous permissions should expire with the doctrine that justified them, because a capable agent acting from stale doctrine becomes a source of error.",
+      "seed_topic_thesis": "Knowledge and myth solve different problems, and organizations fail when they confuse them.",
+      "idea_status": "developed",
+      "angle": "Shift AI governance from permanent capability-based access to time-bounded authority tied to doctrine validity. The operator question is not only whether the agent earned permission, but whether the premise behind that permission is still current.",
+      "hook": "An agent can remain perfectly obedient after its authority has expired.",
       "source_bundle_id": null,
       "timely_subject": null,
       "draft_ref": null,
       "winner_id": null,
       "risk_level": "low",
       "freshness_deadline": null,
-      "publish_payload": null
+      "publish_payload": null,
+      "novel_idea": {
+        "pass": true,
+        "topic_thesis": "Autonomous permissions should expire with the doctrine that justified them, because a capable agent acting from stale doctrine becomes a source of error.",
+        "angle": "Shift AI governance from permanent capability-based access to time-bounded authority tied to doctrine validity. The operator question is not only whether the agent earned permission, but whether the premise behind that permission is still current.",
+        "hook": "An agent can remain perfectly obedient after its authority has expired.",
+        "argument_summary": "Organizations commonly broaden agent permissions after outputs test well and strategic context appears aligned. But that alignment is temporary: doctrine has a half-life as markets, obligations, strategy, and operating reality change. An agent can therefore keep executing competently and consistently after its governing premise has become stale, turning faithful execution into coherent wrongness. Permissions should be tied to a specific doctrine version, owner, and update cadence, then narrow or stop when that doctrine exceeds its useful life until renewed through current context and reality feedback. This is distinct from testing alignment before granting access; it governs how authority decays after access has already been granted.",
+        "novelty_score": 9,
+        "closest_post_id": "019ff648-1a52-a05b-2c6a-0622be944bdc",
+        "novelty_rationale": "The closest post argues that humans and machines must pass the same Context Checksum before permissions increase. This argument addresses a different failure mechanism and operator decision: strategic alignment can decay after permission is granted even when agent capability and obedience remain intact. The substantive addition is permission expiration based on doctrine half-life, not another pre-deployment alignment test.",
+        "source_grounding": "The source defines doctrine half-life as how long doctrine remains valid, current, and understood before drift or world change makes it stale. It warns that stale doctrine can regulate confidently, asks who is accountable when doctrine ages but an agent keeps acting, requires permissions and blast radius to track doctrine maturity, and identifies coherent wrongness as faithful action from a false premise.",
+        "gate_version": 2,
+        "model": "gpt-5.6-sol",
+        "history_count": 98,
+        "history_fingerprint": "d02c4080f9fb0855ba21cc5bab0fcb7e0dd48b4b0a813562c532f840f8d18e20",
+        "developed_at": "2026-12-21T05:45:56.313Z"
+      },
+      "preparation": {
+        "status": "ready",
+        "prepared_at": "2026-12-21T05:46:55.289Z",
+        "history_fingerprint": "d02c4080f9fb0855ba21cc5bab0fcb7e0dd48b4b0a813562c532f840f8d18e20",
+        "attempts": [
+          {
+            "content_type": "decoder_ring",
+            "seed_topic_thesis": "Epimetabolic Rate is the only scoreboard that really matters in periods of fast change.",
+            "status": "failed",
+            "reason": "unexpected_error",
+            "error": "Gemini Deep Research create failed (404): {\"error\":{\"message\":\"The preview agent 'deep-research-pro-preview-12-2025' has been shut down. Please migrate your workloads to 'deep-research-preview-04-2026' instead.\",\"code\":\"not_found\"}}",
+            "details": null
+          },
+          {
+            "content_type": "extracted_insight",
+            "seed_topic_thesis": "Run Time and Ritual Time require different forms of accountability.",
+            "status": "skipped",
+            "reason": "no_passing_candidate",
+            "error": null,
+            "details": null
+          },
+          {
+            "content_type": "extracted_insight",
+            "seed_topic_thesis": "Knowledge and myth solve different problems, and organizations fail when they confuse them.",
+            "status": "prepared",
+            "reason": null,
+            "error": null,
+            "details": null
+          }
+        ],
+        "package": {
+          "version": 1,
+          "prepared_at": "2026-12-21T05:46:55.289Z",
+          "history_fingerprint": "d02c4080f9fb0855ba21cc5bab0fcb7e0dd48b4b0a813562c532f840f8d18e20",
+          "payload": {
+            "item_id": "bf7546858a80",
+            "scheduled_at": "2026-12-21T13:30:00.000Z",
+            "content_type": "extracted_insight",
+            "pillar": "Extracted Insights",
+            "topic_thesis": "Autonomous permissions should expire with the doctrine that justified them, because a capable agent acting from stale doctrine becomes a source of error.",
+            "angle": "Shift AI governance from permanent capability-based access to time-bounded authority tied to doctrine validity. The operator question is not only whether the agent earned permission, but whether the premise behind that permission is still current.",
+            "hook": "The most dangerous AI agent may be the one that earned your trust six months ago.",
+            "body_text": "The most dangerous AI agent may be the one that earned your trust six months ago.\n\nDoctrine is strategy made executable: the premises, tradeoffs, permissions, and stop conditions an agent acts from. Doctrine has a half-life. The world moves, commitments change, and yesterday’s sound instruction becomes today’s confident error.\n\nA pricing agent can follow every rule perfectly while protecting a margin strategy the company has already abandoned. Nothing is “broken.” The agent is coherent. The premise is stale.\n\nAutonomous permissions should therefore expire with the doctrine version that justified them. When that doctrine reaches its review date—or reality contradicts it—the agent drops back to suggest-only until authority is renewed.\n\nThe operator question is not just whether the agent earned permission. It is whether the premise behind that permission is still current.",
+            "footer_text": "The world is not going to slow down for us. The Dionysus Program is a free set of rites for becoming the kind of people who can keep up — without becoming less human. dionysusprogram.com",
+            "footer_index": 19,
+            "footer_divider": "---",
+            "final_text": "The most dangerous AI agent may be the one that earned your trust six months ago.\n\nDoctrine is strategy made executable: the premises, tradeoffs, permissions, and stop conditions an agent acts from. Doctrine has a half-life. The world moves, commitments change, and yesterday’s sound instruction becomes today’s confident error.\n\nA pricing agent can follow every rule perfectly while protecting a margin strategy the company has already abandoned. Nothing is “broken.” The agent is coherent. The premise is stale.\n\nAutonomous permissions should therefore expire with the doctrine version that justified them. When that doctrine reaches its review date—or reality contradicts it—the agent drops back to suggest-only until authority is renewed.\n\nThe operator question is not just whether the agent earned permission. It is whether the premise behind that permission is still current.\n\n---\n\nThe world is not going to slow down for us. The Dionysus Program is a free set of rites for becoming the kind of people who can keep up — without becoming less human. dionysusprogram.com",
+            "winning_candidate_id": "3dcba44a726c",
+            "winning_score": 9,
+            "source_refs": [],
+            "research_bundle_id": null,
+            "timely_subject": null
+          },
+          "prepared_note": {
+            "body": "The most dangerous AI agent may be the one that earned your trust six months ago.\n\nDoctrine is strategy made executable: the premises, tradeoffs, permissions, and stop conditions an agent acts from. Doctrine has a half-life. The world moves, commitments change, and yesterday’s sound instruction becomes today’s confident error.\n\nA pricing agent can follow every rule perfectly while protecting a margin strategy the company has already abandoned. Nothing is “broken.” The agent is coherent. The premise is stale.\n\nAutonomous permissions should therefore expire with the doctrine version that justified them. When that doctrine reaches its review date—or reality contradicts it—the agent drops back to suggest-only until authority is renewed.\n\nThe operator question is not just whether the agent earned permission. It is whether the premise behind that permission is still current.",
+            "sourceMode": "canonical_package"
+          },
+          "x_preflight": {
+            "status": "dry_run",
+            "reason": null,
+            "payload": {
+              "source_channel": "linkedin",
+              "source_final_text_hash": "b5fdf838e6728f110e0d0f861ca8498dad1f8f9205621f860dec58cf7dd62397",
+              "source_winning_candidate_id": "3dcba44a726c",
+              "text": "Agent permissions should be leases, not property.\n\nAn agent may earn autonomy under one strategy and become dangerous under the next without changing a line of code. When the governing premise expires, authority should fall back to suggest-only.",
+              "winning_candidate_id": "58440cf8003c",
+              "winning_score": 8.8
+            },
+            "winnerCandidate": {
+              "id": "58440cf8003c",
+              "writer_model": "gpt-5.6-sol",
+              "prompt_variant": "sharp_claim",
+              "post_text": "Agent permissions should be leases, not property.\n\nAn agent may earn autonomy under one strategy and become dangerous under the next without changing a line of code. When the governing premise expires, authority should fall back to suggest-only.",
+              "self_notes": "Frames autonomy as time-bound authority rather than a permanent capability grant."
+            },
+            "winnerScore": {
+              "id": "c8108ae1f9c6",
+              "candidate_id": "58440cf8003c",
+              "clarity_score": 9.1,
+              "compression_score": 9.3,
+              "diagnostic_score": 9,
+              "anti_cheese_score": 8,
+              "x_fit_score": 9.2,
+              "novelty_score": 8.8,
+              "engagement_score": 8.1,
+              "overall_score": 8.8,
+              "pass": true,
+              "pass_fail_reasons": [
+                "The lease metaphor gives time-bounded authority a fresh, precise frame.",
+                "The suggest-only fallback makes the governance mechanism concrete.",
+                "Minor penalty for the familiar “X, not Y” construction."
+              ]
+            }
+          },
+          "winner_candidate": {
+            "id": "3dcba44a726c",
+            "writer_model": "gpt-5.6-sol",
+            "prompt_variant": "diagnosis_forward",
+            "post_text": "The most dangerous AI agent may be the one that earned your trust six months ago.\n\nDoctrine is strategy made executable: the premises, tradeoffs, permissions, and stop conditions an agent acts from. Doctrine has a half-life. The world moves, commitments change, and yesterday’s sound instruction becomes today’s confident error.\n\nA pricing agent can follow every rule perfectly while protecting a margin strategy the company has already abandoned. Nothing is “broken.” The agent is coherent. The premise is stale.\n\nAutonomous permissions should therefore expire with the doctrine version that justified them. When that doctrine reaches its review date—or reality contradicts it—the agent drops back to suggest-only until authority is renewed.\n\nThe operator question is not just whether the agent earned permission. It is whether the premise behind that permission is still current.",
+            "self_notes": "Live candidate in diagnosis_forward mode."
+          },
+          "winner_score": {
+            "id": "e1722f790a96",
+            "candidate_id": "3dcba44a726c",
+            "voice_score": 9.1,
+            "novelty_score": 8.5,
+            "engagement_score": 8.8,
+            "clarity_score": 9.4,
+            "risk_score": 9.4,
+            "citation_score": 9,
+            "linkedin_native_score": 9,
+            "overall_score": 9,
+            "pass": true,
+            "pass_fail_reasons": [
+              "Strong substantive opener; the danger comes from an agent that previously earned trust, not an obviously defective system.",
+              "Defines doctrine precisely and sustains the read through a concrete pricing-agent failure mode.",
+              "The distinction between coherent execution and a stale premise is sharp and memorable.",
+              "Provides a specific governance mechanism: bind permission to a doctrine version and fall back to suggest-only when validity lapses.",
+              "Ends on the central operator question without adding a soft promotional tail.",
+              "Related to the recent post on permission increases, but advances a novel lifecycle rule: authority must expire when its governing premise expires.",
+              "No policy violations, unsupported external claims, links, hashtags, emojis, or excessive length."
+            ]
+          },
+          "package_gate": {
+            "pass": true,
+            "attempted_candidates": 1,
+            "note_linkedin_novelty_score": 8.5,
+            "note_linkedin_engagement_score": 8.8,
+            "x_status": "dry_run",
+            "x_novelty_score": 8.8,
+            "x_engagement_score": 8.1
+          },
+          "selection_reason": "memory_safe_top_choice",
+          "research_bundle": null
+        }
+      },
+      "fallback": {
+        "attempt": 2,
+        "selected_at": "2026-12-21T05:45:06.126Z",
+        "from_content_type": "decoder_ring",
+        "from_seed_topic_thesis": "Epimetabolic Rate is the only scoreboard that really matters in periods of fast change."
+      },
+      "skip_reason": null
     },
     {
       "id": "b0fef9eef27f",
