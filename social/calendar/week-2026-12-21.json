@@ -355,20 +355,170 @@
       "weekday": "friday",
       "slot_type": "baseline",
       "status": "planned",
-      "content_type": "ritual_recipe",
-      "pillar": "Ritual Recipes",
-      "topic_thesis": "The Weekly Crossing is a practical recurring ritual for metabolizing drift before it hardens.",
-      "seed_topic_thesis": "The Weekly Crossing is a practical recurring ritual for metabolizing drift before it hardens.",
-      "idea_status": "pending",
-      "angle": "Start with a recurring problem and end with a usable move.",
-      "hook": "If your team keeps repeating the same failure, stop adding process. the weekly crossing is a practical recurring ritual for metabolizing drift before it hardens.",
+      "content_type": "extracted_insight",
+      "pillar": "Extracted Insights",
+      "topic_thesis": "Autonomous permissions should expire with the doctrine that justified them, because faithful execution becomes dangerous when the governing map goes stale.",
+      "seed_topic_thesis": "Run Time and Ritual Time require different forms of accountability.",
+      "idea_status": "developed",
+      "angle": "Introduce doctrine half-life as a temporal control on AI autonomy: permission is not permanently earned by one successful evaluation but renewed only while doctrine remains current, owned, and connected to reality feedback.",
+      "hook": "An AI agent should not keep permanent authority under a strategy with an expiration date.",
       "source_bundle_id": null,
       "timely_subject": null,
       "draft_ref": null,
       "winner_id": null,
       "risk_level": "low",
       "freshness_deadline": null,
-      "publish_payload": null
+      "publish_payload": null,
+      "novel_idea": {
+        "pass": true,
+        "topic_thesis": "Autonomous permissions should expire with the doctrine that justified them, because faithful execution becomes dangerous when the governing map goes stale.",
+        "angle": "Introduce doctrine half-life as a temporal control on AI autonomy: permission is not permanently earned by one successful evaluation but renewed only while doctrine remains current, owned, and connected to reality feedback.",
+        "hook": "An AI agent should not keep permanent authority under a strategy with an expiration date.",
+        "argument_summary": "Agents execute from organizational premises encoded in doctrine. Those premises age as markets, obligations, and operating reality change. A capable agent may continue following stale doctrine accurately, converting an outdated premise into coherent wrongness at machine speed. Static permissions therefore create a dangerous mismatch: authority persists after its justification has decayed. Operators should tie permission renewal or automatic downgrades to doctrine freshness, version ownership, evaluation currency, and returning feedback from the boundary of consequence. The relevant question is not only whether an agent was aligned when access was granted, but whether the doctrine authorizing that access is still valid now.",
+        "novelty_score": 9.2,
+        "closest_post_id": "019ff648-1a52-a05b-2c6a-0622be944bdc",
+        "novelty_rationale": "The closest post requires humans and machines to pass a Context Checksum before permissions increase. This argument addresses a different failure mechanism and operator decision: permissions that were legitimately granted can become unsafe over time because doctrine decays. The substantive delta is from admission control based on present alignment to automatic expiration or downgrade based on doctrine half-life. It also extends the coherent-wrongness diagnosis into a specific temporal governance rule not previously published.",
+        "source_grounding": "The source defines doctrine half-life as how long doctrine remains valid, current, and understood; states that bounded agents require current doctrine, permissions, evaluations, stop conditions, escalation triggers, and feedback; asks who is accountable when doctrine ages but an agent keeps acting; and warns that stale doctrine can regulate confidently from a false model. It also states that permissions should rise only as doctrine, evaluations, and Actor feedback mature, and identifies faithful execution of false premises as coherent wrongness.",
+        "gate_version": 2,
+        "model": "gpt-5.6-sol",
+        "history_count": 98,
+        "history_fingerprint": "d02c4080f9fb0855ba21cc5bab0fcb7e0dd48b4b0a813562c532f840f8d18e20",
+        "developed_at": "2026-12-25T06:08:38.410Z"
+      },
+      "preparation": {
+        "status": "ready",
+        "prepared_at": "2026-12-25T06:09:45.237Z",
+        "history_fingerprint": "d02c4080f9fb0855ba21cc5bab0fcb7e0dd48b4b0a813562c532f840f8d18e20",
+        "attempts": [
+          {
+            "content_type": "ritual_recipe",
+            "seed_topic_thesis": "The Weekly Crossing is a practical recurring ritual for metabolizing drift before it hardens.",
+            "status": "failed",
+            "reason": "unexpected_error",
+            "error": "Unterminated string in JSON at position 1006",
+            "details": null
+          },
+          {
+            "content_type": "extracted_insight",
+            "seed_topic_thesis": "Run Time and Ritual Time require different forms of accountability.",
+            "status": "prepared",
+            "reason": null,
+            "error": null,
+            "details": null
+          }
+        ],
+        "package": {
+          "version": 1,
+          "prepared_at": "2026-12-25T06:09:45.237Z",
+          "history_fingerprint": "d02c4080f9fb0855ba21cc5bab0fcb7e0dd48b4b0a813562c532f840f8d18e20",
+          "payload": {
+            "item_id": "28ad13bd51a5",
+            "scheduled_at": "2026-12-25T13:30:00.000Z",
+            "content_type": "extracted_insight",
+            "pillar": "Extracted Insights",
+            "topic_thesis": "Autonomous permissions should expire with the doctrine that justified them, because faithful execution becomes dangerous when the governing map goes stale.",
+            "angle": "Introduce doctrine half-life as a temporal control on AI autonomy: permission is not permanently earned by one successful evaluation but renewed only while doctrine remains current, owned, and connected to reality feedback.",
+            "hook": "The most dangerous AI agent may be the one doing exactly what it was told.",
+            "body_text": "The most dangerous AI agent may be the one doing exactly what it was told.\n\nDoctrine half-life is how long an organization’s operating map remains valid, current, and understood before the world—or the organization—moves on.\n\nAn agent may pass every evaluation today, then faithfully execute stale doctrine next quarter. Picture a sales agent continuing to offer terms the company can no longer support. The execution is coherent. The map is wrong.\n\nThat means autonomous permission cannot be permanently earned by one successful evaluation. It should remain active only while the governing doctrine is versioned, owned, and connected to feedback from the people and systems touching reality.\n\nWhen doctrine reaches the end of its half-life, permission should contract until the map is renewed.\n\nOtherwise, autonomy turns yesterday’s judgment into tomorrow’s commitments—at machine speed.",
+            "footer_text": "If this resonated, the full program is free: critique → dissolution → reconstitution → renewal. One loop. Every scale. dionysusprogram.com",
+            "footer_index": 11,
+            "footer_divider": "---",
+            "final_text": "The most dangerous AI agent may be the one doing exactly what it was told.\n\nDoctrine half-life is how long an organization’s operating map remains valid, current, and understood before the world—or the organization—moves on.\n\nAn agent may pass every evaluation today, then faithfully execute stale doctrine next quarter. Picture a sales agent continuing to offer terms the company can no longer support. The execution is coherent. The map is wrong.\n\nThat means autonomous permission cannot be permanently earned by one successful evaluation. It should remain active only while the governing doctrine is versioned, owned, and connected to feedback from the people and systems touching reality.\n\nWhen doctrine reaches the end of its half-life, permission should contract until the map is renewed.\n\nOtherwise, autonomy turns yesterday’s judgment into tomorrow’s commitments—at machine speed.\n\n---\n\nIf this resonated, the full program is free: critique → dissolution → reconstitution → renewal. One loop. Every scale. dionysusprogram.com",
+            "winning_candidate_id": "5d0b7eb027e6",
+            "winning_score": 9.1,
+            "source_refs": [],
+            "research_bundle_id": null,
+            "timely_subject": null
+          },
+          "prepared_note": {
+            "body": "The most dangerous AI agent may be the one doing exactly what it was told.\n\nDoctrine half-life is how long an organization’s operating map remains valid, current, and understood before the world—or the organization—moves on.\n\nAn agent may pass every evaluation today, then faithfully execute stale doctrine next quarter. Picture a sales agent continuing to offer terms the company can no longer support. The execution is coherent. The map is wrong.\n\nThat means autonomous permission cannot be permanently earned by one successful evaluation. It should remain active only while the governing doctrine is versioned, owned, and connected to feedback from the people and systems touching reality.\n\nWhen doctrine reaches the end of its half-life, permission should contract until the map is renewed.\n\nOtherwise, autonomy turns yesterday’s judgment into tomorrow’s commitments—at machine speed.",
+            "sourceMode": "canonical_package"
+          },
+          "x_preflight": {
+            "status": "dry_run",
+            "reason": null,
+            "payload": {
+              "source_channel": "linkedin",
+              "source_final_text_hash": "ec53b5b96483bd0c00dad267d95b3928125d257c12cebad482bb0371cfb7b8e2",
+              "source_winning_candidate_id": "5d0b7eb027e6",
+              "text": "A procurement agent renews six months of inventory just as the company shifts to cash preservation. The order is accurate, approved, and ruinous.\n\nThe failure began when a temporary operating assumption was given permanent machine permission.",
+              "winning_candidate_id": "8b3d112747e1",
+              "winning_score": 8.8
+            },
+            "winnerCandidate": {
+              "id": "8b3d112747e1",
+              "writer_model": "gpt-5.6-sol",
+              "prompt_variant": "concrete_consequence",
+              "post_text": "A procurement agent renews six months of inventory just as the company shifts to cash preservation. The order is accurate, approved, and ruinous.\n\nThe failure began when a temporary operating assumption was given permanent machine permission.",
+              "self_notes": "Makes doctrine decay tangible through an approved decision with severe cash consequences."
+            },
+            "winnerScore": {
+              "id": "88462acc1419",
+              "candidate_id": "8b3d112747e1",
+              "clarity_score": 9.3,
+              "compression_score": 9.2,
+              "diagnostic_score": 8.9,
+              "anti_cheese_score": 9,
+              "x_fit_score": 9,
+              "novelty_score": 8.5,
+              "engagement_score": 8.9,
+              "overall_score": 8.8,
+              "pass": true,
+              "pass_fail_reasons": [
+                "The inventory commitment makes stale authority tangible and consequential.",
+                "“Accurate, approved, and ruinous” earns its tension rather than performing cleverness.",
+                "The landing isolates the fresh issue: temporary assumptions receiving permanent permission."
+              ]
+            }
+          },
+          "winner_candidate": {
+            "id": "5d0b7eb027e6",
+            "writer_model": "gpt-5.6-sol",
+            "prompt_variant": "hook_forward",
+            "post_text": "The most dangerous AI agent may be the one doing exactly what it was told.\n\nDoctrine half-life is how long an organization’s operating map remains valid, current, and understood before the world—or the organization—moves on.\n\nAn agent may pass every evaluation today, then faithfully execute stale doctrine next quarter. Picture a sales agent continuing to offer terms the company can no longer support. The execution is coherent. The map is wrong.\n\nThat means autonomous permission cannot be permanently earned by one successful evaluation. It should remain active only while the governing doctrine is versioned, owned, and connected to feedback from the people and systems touching reality.\n\nWhen doctrine reaches the end of its half-life, permission should contract until the map is renewed.\n\nOtherwise, autonomy turns yesterday’s judgment into tomorrow’s commitments—at machine speed.",
+            "self_notes": "Live candidate in hook_forward mode."
+          },
+          "winner_score": {
+            "id": "4a0c86d23e5a",
+            "candidate_id": "5d0b7eb027e6",
+            "voice_score": 9.2,
+            "novelty_score": 8.5,
+            "engagement_score": 9.1,
+            "clarity_score": 9.3,
+            "risk_score": 9.6,
+            "citation_score": 9.4,
+            "linkedin_native_score": 9.1,
+            "overall_score": 9.1,
+            "pass": true,
+            "pass_fail_reasons": [
+              "Strong substantive opener creates immediate tension without clickbait.",
+              "Clearly defines doctrine half-life and distinguishes agent fidelity from doctrine validity.",
+              "Concrete sales-agent example gives the abstract control a visible consequence.",
+              "Introduces a genuinely useful temporal permission rule rather than merely summarizing prior posts about alignment.",
+              "Concise, well structured, and ends with a sharp machine-speed consequence.",
+              "No links, hashtags, emojis, unsupported statistics, or length violations."
+            ]
+          },
+          "package_gate": {
+            "pass": true,
+            "attempted_candidates": 1,
+            "note_linkedin_novelty_score": 8.5,
+            "note_linkedin_engagement_score": 9.1,
+            "x_status": "dry_run",
+            "x_novelty_score": 8.5,
+            "x_engagement_score": 8.9
+          },
+          "selection_reason": "memory_safe_top_choice",
+          "research_bundle": null
+        }
+      },
+      "fallback": {
+        "attempt": 1,
+        "selected_at": "2026-12-25T06:08:05.310Z",
+        "from_content_type": "ritual_recipe",
+        "from_seed_topic_thesis": "The Weekly Crossing is a practical recurring ritual for metabolizing drift before it hardens."
+      },
+      "skip_reason": null
     }
   ]
 }
