@@ -12,20 +12,171 @@
       "weekday": "monday",
       "slot_type": "baseline",
       "status": "planned",
-      "content_type": "decoder_ring",
-      "pillar": "Decoder Ring",
-      "topic_thesis": "Epimetabolic Rate is the only scoreboard that really matters in periods of fast change.",
-      "seed_topic_thesis": "Epimetabolic Rate is the only scoreboard that really matters in periods of fast change.",
-      "idea_status": "pending",
-      "angle": "Do not summarize the news; diagnose the pattern underneath it.",
-      "hook": "Most people are misreading what this story is actually about. epimetabolic rate is the only scoreboard that really matters in periods of fast change.",
+      "content_type": "extracted_insight",
+      "pillar": "Extracted Insights",
+      "topic_thesis": "AI governance should classify actions by consequence and reversibility, not by whether a human or machine performs them.",
+      "seed_topic_thesis": "Run Time and Ritual Time require different forms of accountability.",
+      "idea_status": "developed",
+      "angle": "Challenge “human in the loop” as a sufficient governance standard. Explain that authoring, execution, and reality-contact are functions rather than human-versus-machine categories, then give operators a consequence-based boundary for permissions and review.",
+      "hook": "A human approving an agent does not make the workflow governed.",
       "source_bundle_id": null,
       "timely_subject": null,
       "draft_ref": null,
       "winner_id": null,
       "risk_level": "low",
       "freshness_deadline": null,
-      "publish_payload": null
+      "publish_payload": null,
+      "novel_idea": {
+        "pass": true,
+        "topic_thesis": "AI governance should classify actions by consequence and reversibility, not by whether a human or machine performs them.",
+        "angle": "Challenge “human in the loop” as a sufficient governance standard. Explain that authoring, execution, and reality-contact are functions rather than human-versus-machine categories, then give operators a consequence-based boundary for permissions and review.",
+        "hook": "A human approving an agent does not make the workflow governed.",
+        "argument_summary": "The source defines agency as the capacity to change the world or create commitments, and treats Auteurs, Agents, and Actors as substrate-neutral functions. A human can mechanically relay stale doctrine, while a machine can issue a refund, contact a customer, deploy code, or create another real consequence. Human presence therefore does not establish control. Governance should instead follow what an action can touch: its reversibility, blast radius, permission level, stop conditions, and feedback from the boundary of consequence. Low-consequence drafts may need little review regardless of who produced them; customer-visible or irreversible actions require explicit doctrine, escalation paths, and accountable human authorization. This differs from the prior human-middleware argument by changing the governance boundary itself—from who performs or reviews the work to what commitments the work can create.",
+        "novelty_score": 9,
+        "closest_post_id": "019fae5f-c94c-be8f-7628-216e2ec120b9",
+        "novelty_rationale": "The closest post argues that people should not serve as context-carrying middleware and that doctrine should connect intent to agents. This argument makes a different central claim: human-versus-machine identity is the wrong basis for governance. It introduces consequence, reversibility, and commitment creation as the controlling boundary for permissions and review. That is a distinct decision rule, not a restatement of the architectural case against human middleware.",
+        "source_grounding": "The “Auteurs, Agents, Actors” section states that these are coherence-loop functions, not human-machine categories, and that a machine may occupy the Actor function while accountability remains with the authorizing human organization. “The Coherence Ceiling” defines agency through actions that change the world or create commitments. The doctrine-to-agent guidance requires permissions, stop conditions, escalation triggers, blast-radius limits, risk-proportional review, and reality feedback. Appendix B explicitly grades permissions by consequence and reversibility, reserving customer-visible and irreversible action for mature doctrine, evaluations, and escalation paths.",
+        "gate_version": 2,
+        "model": "gpt-5.6-sol",
+        "history_count": 98,
+        "history_fingerprint": "d02c4080f9fb0855ba21cc5bab0fcb7e0dd48b4b0a813562c532f840f8d18e20",
+        "developed_at": "2026-12-28T06:43:51.268Z"
+      },
+      "preparation": {
+        "status": "ready",
+        "prepared_at": "2026-12-28T06:45:10.115Z",
+        "history_fingerprint": "d02c4080f9fb0855ba21cc5bab0fcb7e0dd48b4b0a813562c532f840f8d18e20",
+        "attempts": [
+          {
+            "content_type": "decoder_ring",
+            "seed_topic_thesis": "Epimetabolic Rate is the only scoreboard that really matters in periods of fast change.",
+            "status": "failed",
+            "reason": "unexpected_error",
+            "error": "Gemini Deep Research create failed (404): {\"error\":{\"message\":\"The preview agent 'deep-research-pro-preview-12-2025' has been shut down. Please migrate your workloads to 'deep-research-preview-04-2026' instead.\",\"code\":\"not_found\"}}",
+            "details": null
+          },
+          {
+            "content_type": "extracted_insight",
+            "seed_topic_thesis": "Run Time and Ritual Time require different forms of accountability.",
+            "status": "prepared",
+            "reason": null,
+            "error": null,
+            "details": null
+          }
+        ],
+        "package": {
+          "version": 1,
+          "prepared_at": "2026-12-28T06:45:10.115Z",
+          "history_fingerprint": "d02c4080f9fb0855ba21cc5bab0fcb7e0dd48b4b0a813562c532f840f8d18e20",
+          "payload": {
+            "item_id": "74e549bf20a4",
+            "scheduled_at": "2026-12-28T13:30:00.000Z",
+            "content_type": "extracted_insight",
+            "pillar": "Extracted Insights",
+            "topic_thesis": "AI governance should classify actions by consequence and reversibility, not by whether a human or machine performs them.",
+            "angle": "Challenge “human in the loop” as a sufficient governance standard. Explain that authoring, execution, and reality-contact are functions rather than human-versus-machine categories, then give operators a consequence-based boundary for permissions and review.",
+            "hook": "“Human in the loop” tells you who clicked. It does not tell you what can break.",
+            "body_text": "“Human in the loop” tells you who clicked. It does not tell you what can break.\n\nAuteurs author doctrine. Agents execute it. Actors expose it to reality. These are functions, not human-versus-machine categories. A person can be an Agent following stale instructions. A machine can be an Actor touching customers, money, or operations.\n\nImagine an AI proposes a refund and a human approves it in two seconds. Technically, a human was in the loop. Operationally, the system still made an external commitment with financial and trust consequences.\n\nGovernance should follow consequence and reversibility. Suggest-only work can tolerate ambiguity. Reversible internal actions need clear limits. Customer-visible or irreversible actions require explicit doctrine, proportional review, stop conditions, and a bounded blast radius.\n\nDo not govern the identity of the actor. Govern what the action can do to the world.",
+            "footer_text": "If you want the full framework behind these posts — the equation, the archetypes, the rituals, the simulation — The Dionysus Program is free at dionysusprogram.com.",
+            "footer_index": 7,
+            "footer_divider": "---",
+            "final_text": "“Human in the loop” tells you who clicked. It does not tell you what can break.\n\nAuteurs author doctrine. Agents execute it. Actors expose it to reality. These are functions, not human-versus-machine categories. A person can be an Agent following stale instructions. A machine can be an Actor touching customers, money, or operations.\n\nImagine an AI proposes a refund and a human approves it in two seconds. Technically, a human was in the loop. Operationally, the system still made an external commitment with financial and trust consequences.\n\nGovernance should follow consequence and reversibility. Suggest-only work can tolerate ambiguity. Reversible internal actions need clear limits. Customer-visible or irreversible actions require explicit doctrine, proportional review, stop conditions, and a bounded blast radius.\n\nDo not govern the identity of the actor. Govern what the action can do to the world.\n\n---\n\nIf you want the full framework behind these posts — the equation, the archetypes, the rituals, the simulation — The Dionysus Program is free at dionysusprogram.com.",
+            "winning_candidate_id": "8f6f3cb9eaef",
+            "winning_score": 9,
+            "source_refs": [],
+            "research_bundle_id": null,
+            "timely_subject": null
+          },
+          "prepared_note": {
+            "body": "“Human in the loop” tells you who clicked. It does not tell you what can break.\n\nAuteurs author doctrine. Agents execute it. Actors expose it to reality. These are functions, not human-versus-machine categories. A person can be an Agent following stale instructions. A machine can be an Actor touching customers, money, or operations.\n\nImagine an AI proposes a refund and a human approves it in two seconds. Technically, a human was in the loop. Operationally, the system still made an external commitment with financial and trust consequences.\n\nGovernance should follow consequence and reversibility. Suggest-only work can tolerate ambiguity. Reversible internal actions need clear limits. Customer-visible or irreversible actions require explicit doctrine, proportional review, stop conditions, and a bounded blast radius.\n\nDo not govern the identity of the actor. Govern what the action can do to the world.",
+            "sourceMode": "canonical_package"
+          },
+          "x_preflight": {
+            "status": "dry_run",
+            "reason": null,
+            "payload": {
+              "source_channel": "linkedin",
+              "source_final_text_hash": "6273d0dc74b712c172bd3a70c442be1d421e0c9ccefc58e90571a32f8579ae0f",
+              "source_winning_candidate_id": "8f6f3cb9eaef",
+              "text": "First the agent drafted refunds. Then humans approved nearly all of them. Then approval became a queue to clear.\n\nNothing formally became autonomous. In practice, the review step had become latency with a name. Control decays when attention is assumed rather than designed.",
+              "winning_candidate_id": "913f38e2fe3a",
+              "winning_score": 8.9
+            },
+            "winnerCandidate": {
+              "id": "913f38e2fe3a",
+              "writer_model": "gpt-5.6-sol",
+              "prompt_variant": "compressed_story",
+              "post_text": "First the agent drafted refunds. Then humans approved nearly all of them. Then approval became a queue to clear.\n\nNothing formally became autonomous. In practice, the review step had become latency with a name. Control decays when attention is assumed rather than designed.",
+              "self_notes": "Shows how nominal oversight quietly erodes through repetition without any formal permission change."
+            },
+            "winnerScore": {
+              "id": "c18b19cee162",
+              "candidate_id": "913f38e2fe3a",
+              "clarity_score": 9,
+              "compression_score": 8.9,
+              "diagnostic_score": 9.1,
+              "anti_cheese_score": 8.2,
+              "x_fit_score": 9.1,
+              "novelty_score": 8.5,
+              "engagement_score": 8.8,
+              "overall_score": 8.9,
+              "pass": true,
+              "pass_fail_reasons": [
+                "Freshest angle: it shows oversight decaying through routine rather than merely declaring human review inadequate.",
+                "“Approval became a queue to clear” is a concrete operational tell.",
+                "The final diagnosis is earned, useful, and lands cleanly."
+              ]
+            }
+          },
+          "winner_candidate": {
+            "id": "8f6f3cb9eaef",
+            "writer_model": "gpt-5.6-sol",
+            "prompt_variant": "diagnosis_forward",
+            "post_text": "“Human in the loop” tells you who clicked. It does not tell you what can break.\n\nAuteurs author doctrine. Agents execute it. Actors expose it to reality. These are functions, not human-versus-machine categories. A person can be an Agent following stale instructions. A machine can be an Actor touching customers, money, or operations.\n\nImagine an AI proposes a refund and a human approves it in two seconds. Technically, a human was in the loop. Operationally, the system still made an external commitment with financial and trust consequences.\n\nGovernance should follow consequence and reversibility. Suggest-only work can tolerate ambiguity. Reversible internal actions need clear limits. Customer-visible or irreversible actions require explicit doctrine, proportional review, stop conditions, and a bounded blast radius.\n\nDo not govern the identity of the actor. Govern what the action can do to the world.",
+            "self_notes": "Live candidate in diagnosis_forward mode."
+          },
+          "winner_score": {
+            "id": "a0c108774bcc",
+            "candidate_id": "8f6f3cb9eaef",
+            "voice_score": 9,
+            "novelty_score": 8.3,
+            "engagement_score": 9,
+            "clarity_score": 9.2,
+            "risk_score": 9.4,
+            "citation_score": 9.2,
+            "linkedin_native_score": 9.1,
+            "overall_score": 9,
+            "pass": true,
+            "pass_fail_reasons": [
+              "Sharp opener creates immediate pattern-recognition: governance is about what can break, not who clicked.",
+              "The two-second refund approval is a concrete and credible tell that sustains attention.",
+              "Clear explanation of Auteurs, Agents, and Actors without turning into an article summary.",
+              "The permission boundary follows directly from consequence, reversibility, and blast radius.",
+              "Final line is concise, memorable, and operationally useful.",
+              "Under the word limit and fully compliant with the no-link/no-emoji/no-hashtag policy.",
+              "Slight conceptual adjacency to recent governance posts, but the human-approval critique and substrate-neutral distinction are novel enough to pass."
+            ]
+          },
+          "package_gate": {
+            "pass": true,
+            "attempted_candidates": 1,
+            "note_linkedin_novelty_score": 8.3,
+            "note_linkedin_engagement_score": 9,
+            "x_status": "dry_run",
+            "x_novelty_score": 8.5,
+            "x_engagement_score": 8.8
+          },
+          "selection_reason": "memory_safe_top_choice",
+          "research_bundle": null
+        }
+      },
+      "fallback": {
+        "attempt": 1,
+        "selected_at": "2026-12-28T06:43:31.046Z",
+        "from_content_type": "decoder_ring",
+        "from_seed_topic_thesis": "Epimetabolic Rate is the only scoreboard that really matters in periods of fast change."
+      },
+      "skip_reason": null
     },
     {
       "id": "8690f0139e27",
