@@ -189,18 +189,175 @@
       "status": "planned",
       "content_type": "extracted_insight",
       "pillar": "Extracted Insights",
-      "topic_thesis": "Run Time and Ritual Time require different forms of accountability.",
-      "seed_topic_thesis": "Run Time and Ritual Time require different forms of accountability.",
-      "idea_status": "pending",
-      "angle": "Name the concept, explain it plainly, and show why it matters now.",
-      "hook": "The mistake leaders keep making is thinking run time and ritual time require different forms of accountability.",
+      "topic_thesis": "As AI multiplies possible actions, the cheapest way to preserve coherence is to specify what the organization refuses before expanding what its agents may do.",
+      "seed_topic_thesis": "Crimes Against Ren are real because truth can still be weaponized against the substrate that makes truth possible.",
+      "idea_status": "developed",
+      "angle": "Treat anti-goals, kill criteria, and blast-radius limits as core control architecture rather than defensive paperwork. They reduce the number of actions requiring downstream evaluation and supervision.",
+      "hook": "When AI makes action cheap, the most valuable part of doctrine may be the list of things the organization refuses to do.",
       "source_bundle_id": null,
       "timely_subject": null,
       "draft_ref": null,
       "winner_id": null,
       "risk_level": "low",
       "freshness_deadline": null,
-      "publish_payload": null
+      "publish_payload": null,
+      "novel_idea": {
+        "pass": true,
+        "topic_thesis": "As AI multiplies possible actions, the cheapest way to preserve coherence is to specify what the organization refuses before expanding what its agents may do.",
+        "angle": "Treat anti-goals, kill criteria, and blast-radius limits as core control architecture rather than defensive paperwork. They reduce the number of actions requiring downstream evaluation and supervision.",
+        "hook": "When AI makes action cheap, the most valuable part of doctrine may be the list of things the organization refuses to do.",
+        "argument_summary": "AI increases the variety of actions an organization can take. Preserving coherence then requires enough regulatory variety—doctrine, evaluations, permissions, feedback, and judgment—to govern those actions. Most organizations respond by adding downstream review capacity, but the source identifies a cheaper second lever: attenuate action variety upstream. Explicit anti-goals, kill criteria, work-in-process caps, and blast-radius limits eliminate unacceptable branches before agents generate work, commitments, and contradictions. The operator decision is therefore to define refusals and globally wrong local wins before deploying more agency, especially where actions touch customers, money, production systems, or irreversible commitments.",
+        "novelty_score": 9.2,
+        "closest_post_id": "01a00fe4-30b5-284a-4bec-bc7290bb4d07",
+        "novelty_rationale": "The closest prior post argues that distributing AI capability without distributing regulatory capacity creates a control gap. This argument introduces a different causal mechanism and operator decision: rather than only expanding regulatory capacity to match growing agency, reduce the agency variety that needs regulation by pruning unacceptable actions upstream. It moves from the general need for control to a specific and counterintuitive design principle—refusal can scale more cheaply than review.",
+        "source_grounding": "The Coherence Ceiling applies Ashby’s law that only variety can absorb variety and distinguishes agency variety from regulatory variety. The Ashby letter names two control levers: amplify the regulator through doctrine and evaluations, or attenuate disturbance through anti-goals, kill criteria, blast-radius limits, and caps on work in process, noting that attenuation is usually cheaper. The doctrine and Minimum Viable Coherence Program sections likewise require refusals, kill criteria, permission boundaries, and examples of local wins that would be globally wrong.",
+        "gate_version": 2,
+        "model": "gpt-5.6-sol",
+        "history_count": 98,
+        "history_fingerprint": "d02c4080f9fb0855ba21cc5bab0fcb7e0dd48b4b0a813562c532f840f8d18e20",
+        "developed_at": "2026-12-30T06:37:15.462Z"
+      },
+      "preparation": {
+        "status": "ready",
+        "prepared_at": "2026-12-30T06:38:40.266Z",
+        "history_fingerprint": "d02c4080f9fb0855ba21cc5bab0fcb7e0dd48b4b0a813562c532f840f8d18e20",
+        "attempts": [
+          {
+            "content_type": "extracted_insight",
+            "seed_topic_thesis": "Run Time and Ritual Time require different forms of accountability.",
+            "status": "skipped",
+            "reason": "no_passing_candidate",
+            "error": null,
+            "details": null
+          },
+          {
+            "content_type": "extracted_insight",
+            "seed_topic_thesis": "Knowledge and myth solve different problems, and organizations fail when they confuse them.",
+            "status": "skipped",
+            "reason": "no_passing_candidate",
+            "error": null,
+            "details": null
+          },
+          {
+            "content_type": "extracted_insight",
+            "seed_topic_thesis": "Crimes Against Ren are real because truth can still be weaponized against the substrate that makes truth possible.",
+            "status": "prepared",
+            "reason": null,
+            "error": null,
+            "details": null
+          }
+        ],
+        "package": {
+          "version": 1,
+          "prepared_at": "2026-12-30T06:38:40.266Z",
+          "history_fingerprint": "d02c4080f9fb0855ba21cc5bab0fcb7e0dd48b4b0a813562c532f840f8d18e20",
+          "payload": {
+            "item_id": "8690f0139e27",
+            "scheduled_at": "2026-12-30T13:30:00.000Z",
+            "content_type": "extracted_insight",
+            "pillar": "Extracted Insights",
+            "topic_thesis": "As AI multiplies possible actions, the cheapest way to preserve coherence is to specify what the organization refuses before expanding what its agents may do.",
+            "angle": "Treat anti-goals, kill criteria, and blast-radius limits as core control architecture rather than defensive paperwork. They reduce the number of actions requiring downstream evaluation and supervision.",
+            "hook": "The cheapest AI control is refusal.",
+            "body_text": "The cheapest AI control is refusal.\n\nAs agents multiply possible actions, every additional branch creates downstream work: evaluation, supervision, exception handling, deletion, repair. More agency can produce less throughput.\n\nW. Ross Ashby’s rule was simple: “Only variety can absorb variety.” But regulatory variety is expensive. The cheaper move is often to reduce action variety upstream.\n\nConsider a customer agent. Before expanding what it may resolve, define the anti-goals, kill criteria, and blast-radius limits: it cannot make irreversible promises, it must stop when a safety claim appears, and it cannot expose more than a fixed amount of money.\n\nThose constraints are not defensive paperwork. They are control architecture. They eliminate entire classes of actions the organization would otherwise need to inspect after the fact.\n\nWrite the refusal layer before the permission layer.",
+            "footer_text": "I released The Dionysus Program for free because ideas improve under public stress, not behind paywalls. Read it, critique it, kill what does not work. dionysusprogram.com",
+            "footer_index": 12,
+            "footer_divider": "---",
+            "final_text": "The cheapest AI control is refusal.\n\nAs agents multiply possible actions, every additional branch creates downstream work: evaluation, supervision, exception handling, deletion, repair. More agency can produce less throughput.\n\nW. Ross Ashby’s rule was simple: “Only variety can absorb variety.” But regulatory variety is expensive. The cheaper move is often to reduce action variety upstream.\n\nConsider a customer agent. Before expanding what it may resolve, define the anti-goals, kill criteria, and blast-radius limits: it cannot make irreversible promises, it must stop when a safety claim appears, and it cannot expose more than a fixed amount of money.\n\nThose constraints are not defensive paperwork. They are control architecture. They eliminate entire classes of actions the organization would otherwise need to inspect after the fact.\n\nWrite the refusal layer before the permission layer.\n\n---\n\nI released The Dionysus Program for free because ideas improve under public stress, not behind paywalls. Read it, critique it, kill what does not work. dionysusprogram.com",
+            "winning_candidate_id": "806106b6070a",
+            "winning_score": 8.8,
+            "source_refs": [],
+            "research_bundle_id": null,
+            "timely_subject": null
+          },
+          "prepared_note": {
+            "body": "The cheapest AI control is refusal.\n\nAs agents multiply possible actions, every additional branch creates downstream work: evaluation, supervision, exception handling, deletion, repair. More agency can produce less throughput.\n\nW. Ross Ashby’s rule was simple: “Only variety can absorb variety.” But regulatory variety is expensive. The cheaper move is often to reduce action variety upstream.\n\nConsider a customer agent. Before expanding what it may resolve, define the anti-goals, kill criteria, and blast-radius limits: it cannot make irreversible promises, it must stop when a safety claim appears, and it cannot expose more than a fixed amount of money.\n\nThose constraints are not defensive paperwork. They are control architecture. They eliminate entire classes of actions the organization would otherwise need to inspect after the fact.\n\nWrite the refusal layer before the permission layer.",
+            "sourceMode": "canonical_package"
+          },
+          "x_preflight": {
+            "status": "dry_run",
+            "reason": null,
+            "payload": {
+              "source_channel": "linkedin",
+              "source_final_text_hash": "3727eb7d9fabfa80b51d1ac91e28091c26897d7fa39752957d10e3166816a8ba",
+              "source_winning_candidate_id": "806106b6070a",
+              "text": "The support agent offers a refund, a credit, and a renewal concession in one chat. The customer is delighted. Finance spends two days unwinding it.\n\nThe cheapest control wasn’t better review. It was making that combination impossible.",
+              "winning_candidate_id": "02069bec31eb",
+              "winning_score": 8.8
+            },
+            "winnerCandidate": {
+              "id": "02069bec31eb",
+              "writer_model": "gpt-5.6-sol",
+              "prompt_variant": "vivid_tell",
+              "post_text": "The support agent offers a refund, a credit, and a renewal concession in one chat. The customer is delighted. Finance spends two days unwinding it.\n\nThe cheapest control wasn’t better review. It was making that combination impossible.",
+              "self_notes": "Uses a specific transaction as the tell and frames refusal as eliminating cleanup rather than adding oversight."
+            },
+            "winnerScore": {
+              "id": "43b0ca0252f5",
+              "candidate_id": "02069bec31eb",
+              "clarity_score": 9.4,
+              "compression_score": 9.1,
+              "diagnostic_score": 8.8,
+              "anti_cheese_score": 9.3,
+              "x_fit_score": 9.2,
+              "novelty_score": 8.2,
+              "engagement_score": 8.9,
+              "overall_score": 8.8,
+              "pass": true,
+              "pass_fail_reasons": [
+                "The stacked concessions are a concrete tell, and Finance’s two-day unwind makes the cost tangible.",
+                "The landing identifies a specific control mechanism—prohibiting dangerous combinations—rather than offering generic caution.",
+                "Compact, natural, and free of prohibited elements."
+              ]
+            }
+          },
+          "winner_candidate": {
+            "id": "806106b6070a",
+            "writer_model": "gpt-5.6-sol",
+            "prompt_variant": "diagnosis_forward",
+            "post_text": "The cheapest AI control is refusal.\n\nAs agents multiply possible actions, every additional branch creates downstream work: evaluation, supervision, exception handling, deletion, repair. More agency can produce less throughput.\n\nW. Ross Ashby’s rule was simple: “Only variety can absorb variety.” But regulatory variety is expensive. The cheaper move is often to reduce action variety upstream.\n\nConsider a customer agent. Before expanding what it may resolve, define the anti-goals, kill criteria, and blast-radius limits: it cannot make irreversible promises, it must stop when a safety claim appears, and it cannot expose more than a fixed amount of money.\n\nThose constraints are not defensive paperwork. They are control architecture. They eliminate entire classes of actions the organization would otherwise need to inspect after the fact.\n\nWrite the refusal layer before the permission layer.",
+            "self_notes": "Live candidate in diagnosis_forward mode."
+          },
+          "winner_score": {
+            "id": "ea6e996ccfd1",
+            "candidate_id": "806106b6070a",
+            "voice_score": 9,
+            "novelty_score": 8.3,
+            "engagement_score": 8.5,
+            "clarity_score": 9.1,
+            "risk_score": 1.1,
+            "citation_score": 9.1,
+            "linkedin_native_score": 8.8,
+            "overall_score": 8.8,
+            "pass": true,
+            "pass_fail_reasons": [
+              "Sharp, substantive opener creates an immediate and surprising distinction without clickbait.",
+              "Explains the downstream cost of action variety clearly and sustains the argument without repeating the thesis excessively.",
+              "The customer-agent example gives concrete kill criteria and blast-radius limits, though “when a safety claim appears” is slightly underspecified.",
+              "Strongly grounded in the supplied Ashby material and directly advances the brief’s core claim.",
+              "More concise and forceful than the other candidate, with an excellent final line: “Write the refusal layer before the permission layer.”"
+            ]
+          },
+          "package_gate": {
+            "pass": true,
+            "attempted_candidates": 1,
+            "note_linkedin_novelty_score": 8.3,
+            "note_linkedin_engagement_score": 8.5,
+            "x_status": "dry_run",
+            "x_novelty_score": 8.2,
+            "x_engagement_score": 8.9
+          },
+          "selection_reason": "memory_safe_top_choice",
+          "research_bundle": null
+        }
+      },
+      "fallback": {
+        "attempt": 2,
+        "selected_at": "2026-12-30T06:35:55.332Z",
+        "from_content_type": "extracted_insight",
+        "from_seed_topic_thesis": "Run Time and Ritual Time require different forms of accountability."
+      },
+      "skip_reason": null
     },
     {
       "id": "512083f29e9e",
