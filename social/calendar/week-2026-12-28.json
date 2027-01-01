@@ -368,20 +368,185 @@
       "weekday": "friday",
       "slot_type": "baseline",
       "status": "planned",
-      "content_type": "ritual_recipe",
-      "pillar": "Ritual Recipes",
-      "topic_thesis": "The Weekly Crossing is a practical recurring ritual for metabolizing drift before it hardens.",
-      "seed_topic_thesis": "The Weekly Crossing is a practical recurring ritual for metabolizing drift before it hardens.",
-      "idea_status": "pending",
-      "angle": "Start with a recurring problem and end with a usable move.",
-      "hook": "If your team keeps repeating the same failure, stop adding process. the weekly crossing is a practical recurring ritual for metabolizing drift before it hardens.",
+      "content_type": "extracted_insight",
+      "pillar": "Extracted Insights",
+      "topic_thesis": "Autonomous agent permissions should expire with the doctrine version that authorized them, because faithful execution becomes dangerous when the governing premise goes stale.",
+      "seed_topic_thesis": "Crimes Against Ren are real because truth can still be weaponized against the substrate that makes truth possible.",
+      "idea_status": "developed",
+      "angle": "Shift AI governance from one-time approval to time-bounded authority: continued autonomy depends not only on model performance, but on the freshness of the doctrine the model is executing.",
+      "hook": "An agent can pass every evaluation and still need to be shut down—because the strategy it obeys has expired.",
       "source_bundle_id": null,
       "timely_subject": null,
       "draft_ref": null,
       "winner_id": null,
       "risk_level": "low",
       "freshness_deadline": null,
-      "publish_payload": null
+      "publish_payload": null,
+      "novel_idea": {
+        "pass": true,
+        "topic_thesis": "Autonomous agent permissions should expire with the doctrine version that authorized them, because faithful execution becomes dangerous when the governing premise goes stale.",
+        "angle": "Shift AI governance from one-time approval to time-bounded authority: continued autonomy depends not only on model performance, but on the freshness of the doctrine the model is executing.",
+        "hook": "An agent can pass every evaluation and still need to be shut down—because the strategy it obeys has expired.",
+        "argument_summary": "Organizations commonly grant broader permissions after an agent demonstrates accurate outputs and strategic alignment. But doctrine has a half-life: markets move, tradeoffs change, promises become invalid, and contradictions accumulate. An agent may continue executing the old doctrine perfectly, making stale decisions look consistent and locally successful while multiplying obsolete commitments at machine speed. The operator decision is therefore temporal: bind every autonomous permission to a current doctrine version, owner, update cadence, and stop condition; when that doctrine expires or is falsified, downgrade or suspend the permission until it is revalidated. This is distinct from checking alignment before granting access because it governs how previously valid authority decays.",
+        "novelty_score": 9.2,
+        "closest_post_id": "019ff648-1a52-a05b-2c6a-0622be944bdc",
+        "novelty_rationale": "The closest post argues that humans and machines must pass a Context Checksum before autonomous permissions increase. The new argument addresses a different failure mechanism and operator decision: initial agreement does not remain valid indefinitely because doctrine ages. It proposes that existing authority decay with doctrine freshness, even when the agent remains capable, aligned with the old strategy, and technically accurate. This temporal boundary on retained permission is not present in the prior post.",
+        "source_grounding": "The Coherence Ceiling defines doctrine half-life as how long doctrine remains valid, current, and understood before drift or world change makes it stale. Auteurs, Agents, Actors states that agents require current doctrine, canonical retrieval, permissions, evaluations, stop conditions, escalation triggers, and update ownership, and warns that permissions should rise only as doctrine and feedback mature. The Readiness Gate asks who is accountable when doctrine ages but an agent keeps acting. The W. Ross Ashby letter adds that stale doctrine can be worse than none because a false model regulates confidently and becomes a disturbance generator.",
+        "gate_version": 2,
+        "model": "gpt-5.6-sol",
+        "history_count": 98,
+        "history_fingerprint": "d02c4080f9fb0855ba21cc5bab0fcb7e0dd48b4b0a813562c532f840f8d18e20",
+        "developed_at": "2027-01-01T07:01:30.110Z"
+      },
+      "preparation": {
+        "status": "ready",
+        "prepared_at": "2027-01-01T07:02:44.157Z",
+        "history_fingerprint": "d02c4080f9fb0855ba21cc5bab0fcb7e0dd48b4b0a813562c532f840f8d18e20",
+        "attempts": [
+          {
+            "content_type": "ritual_recipe",
+            "seed_topic_thesis": "The Weekly Crossing is a practical recurring ritual for metabolizing drift before it hardens.",
+            "status": "failed",
+            "reason": "unexpected_error",
+            "error": "Unterminated string in JSON at position 630",
+            "details": null
+          },
+          {
+            "content_type": "extracted_insight",
+            "seed_topic_thesis": "Run Time and Ritual Time require different forms of accountability.",
+            "status": "skipped",
+            "reason": "no_passing_candidate",
+            "error": null,
+            "details": null
+          },
+          {
+            "content_type": "extracted_insight",
+            "seed_topic_thesis": "Knowledge and myth solve different problems, and organizations fail when they confuse them.",
+            "status": "skipped",
+            "reason": "no_passing_candidate",
+            "error": null,
+            "details": null
+          },
+          {
+            "content_type": "extracted_insight",
+            "seed_topic_thesis": "Crimes Against Ren are real because truth can still be weaponized against the substrate that makes truth possible.",
+            "status": "prepared",
+            "reason": null,
+            "error": null,
+            "details": null
+          }
+        ],
+        "package": {
+          "version": 1,
+          "prepared_at": "2027-01-01T07:02:44.157Z",
+          "history_fingerprint": "d02c4080f9fb0855ba21cc5bab0fcb7e0dd48b4b0a813562c532f840f8d18e20",
+          "payload": {
+            "item_id": "512083f29e9e",
+            "scheduled_at": "2027-01-01T13:30:00.000Z",
+            "content_type": "extracted_insight",
+            "pillar": "Extracted Insights",
+            "topic_thesis": "Autonomous agent permissions should expire with the doctrine version that authorized them, because faithful execution becomes dangerous when the governing premise goes stale.",
+            "angle": "Shift AI governance from one-time approval to time-bounded authority: continued autonomy depends not only on model performance, but on the freshness of the doctrine the model is executing.",
+            "hook": "An autonomous agent can be perfectly obedient and still become dangerous overnight.",
+            "body_text": "An autonomous agent can be perfectly obedient and still become dangerous overnight.\n\nDoctrine is strategy made executable: the current premises, tradeoffs, permissions, and stop conditions an agent acts from. But doctrine has a half-life. The world changes, the diagnosis ages, and yesterday’s sound instruction becomes today’s coherent wrongness.\n\nIf an agent was authorized to deploy code under doctrine version 12, that authority should not silently survive version 13. The model may be performing exactly as designed while executing a premise the organization no longer believes.\n\nThe permission must expire with the doctrine version that granted it. Continued autonomy should require fresh doctrine, not merely acceptable model performance.",
+            "footer_text": "If you want the full framework behind these posts — the equation, the archetypes, the rituals, the simulation — The Dionysus Program is free at dionysusprogram.com.",
+            "footer_index": 7,
+            "footer_divider": "---",
+            "final_text": "An autonomous agent can be perfectly obedient and still become dangerous overnight.\n\nDoctrine is strategy made executable: the current premises, tradeoffs, permissions, and stop conditions an agent acts from. But doctrine has a half-life. The world changes, the diagnosis ages, and yesterday’s sound instruction becomes today’s coherent wrongness.\n\nIf an agent was authorized to deploy code under doctrine version 12, that authority should not silently survive version 13. The model may be performing exactly as designed while executing a premise the organization no longer believes.\n\nThe permission must expire with the doctrine version that granted it. Continued autonomy should require fresh doctrine, not merely acceptable model performance.\n\n---\n\nIf you want the full framework behind these posts — the equation, the archetypes, the rituals, the simulation — The Dionysus Program is free at dionysusprogram.com.",
+            "winning_candidate_id": "15c9a13a48f2",
+            "winning_score": 8.9,
+            "source_refs": [],
+            "research_bundle_id": null,
+            "timely_subject": null
+          },
+          "prepared_note": {
+            "body": "An autonomous agent can be perfectly obedient and still become dangerous overnight.\n\nDoctrine is strategy made executable: the current premises, tradeoffs, permissions, and stop conditions an agent acts from. But doctrine has a half-life. The world changes, the diagnosis ages, and yesterday’s sound instruction becomes today’s coherent wrongness.\n\nIf an agent was authorized to deploy code under doctrine version 12, that authority should not silently survive version 13. The model may be performing exactly as designed while executing a premise the organization no longer believes.\n\nThe permission must expire with the doctrine version that granted it. Continued autonomy should require fresh doctrine, not merely acceptable model performance.",
+            "sourceMode": "canonical_package"
+          },
+          "x_preflight": {
+            "status": "dry_run",
+            "reason": null,
+            "payload": {
+              "source_channel": "linkedin",
+              "source_final_text_hash": "0c8aabb9ba346d0ba335928ebeacf6f09c3d161984cbe0573fd231fa4ca774e5",
+              "source_winning_candidate_id": "15c9a13a48f2",
+              "text": "Agent permissions should be leases, not property.\n\nA grant made under doctrine v12 should die when v13 becomes active. Otherwise the organization can change its mind while its machines retain the old mandate.",
+              "winning_candidate_id": "0f69e6bfd425",
+              "winning_score": 8.7
+            },
+            "winnerCandidate": {
+              "id": "0f69e6bfd425",
+              "writer_model": "gpt-5.6-sol",
+              "prompt_variant": "sharp_claim",
+              "post_text": "Agent permissions should be leases, not property.\n\nA grant made under doctrine v12 should die when v13 becomes active. Otherwise the organization can change its mind while its machines retain the old mandate.",
+              "self_notes": "Frames autonomy as time-bound authority and lands on the split between organizational intent and machine mandate."
+            },
+            "winnerScore": {
+              "id": "493e9bd85a51",
+              "candidate_id": "0f69e6bfd425",
+              "clarity_score": 9.2,
+              "compression_score": 9.2,
+              "diagnostic_score": 9,
+              "anti_cheese_score": 8.3,
+              "x_fit_score": 8.9,
+              "novelty_score": 8.5,
+              "engagement_score": 7.9,
+              "overall_score": 8.7,
+              "pass": true,
+              "pass_fail_reasons": [
+                "“Leases, not property” gives the thesis a fresh, useful governing model.",
+                "The v12-to-v13 expiration rule is specific and executable.",
+                "Slightly abstract, but compact enough to avoid becoming policy prose."
+              ]
+            }
+          },
+          "winner_candidate": {
+            "id": "15c9a13a48f2",
+            "writer_model": "gpt-5.6-sol",
+            "prompt_variant": "diagnosis_forward",
+            "post_text": "An autonomous agent can be perfectly obedient and still become dangerous overnight.\n\nDoctrine is strategy made executable: the current premises, tradeoffs, permissions, and stop conditions an agent acts from. But doctrine has a half-life. The world changes, the diagnosis ages, and yesterday’s sound instruction becomes today’s coherent wrongness.\n\nIf an agent was authorized to deploy code under doctrine version 12, that authority should not silently survive version 13. The model may be performing exactly as designed while executing a premise the organization no longer believes.\n\nThe permission must expire with the doctrine version that granted it. Continued autonomy should require fresh doctrine, not merely acceptable model performance.",
+            "self_notes": "Live candidate in diagnosis_forward mode."
+          },
+          "winner_score": {
+            "id": "10441edb800d",
+            "candidate_id": "15c9a13a48f2",
+            "voice_score": 9.1,
+            "novelty_score": 8.2,
+            "engagement_score": 8.7,
+            "clarity_score": 9.5,
+            "risk_score": 9.8,
+            "citation_score": 9,
+            "linkedin_native_score": 9.1,
+            "overall_score": 8.9,
+            "pass": true,
+            "pass_fail_reasons": [
+              "Sharp opener establishes immediate tension without clickbait.",
+              "Introduces a distinct governance rule: permissions should be bound to the doctrine version that authorized them.",
+              "The code-deployment example avoids directly repeating the recent pricing-workflow post.",
+              "Concise, source-grounded, and ends on a concrete operational implication.",
+              "No emojis, hashtags, links, unsupported claims, or length violations."
+            ]
+          },
+          "package_gate": {
+            "pass": true,
+            "attempted_candidates": 1,
+            "note_linkedin_novelty_score": 8.2,
+            "note_linkedin_engagement_score": 8.7,
+            "x_status": "dry_run",
+            "x_novelty_score": 8.5,
+            "x_engagement_score": 7.9
+          },
+          "selection_reason": "memory_safe_top_choice",
+          "research_bundle": null
+        }
+      },
+      "fallback": {
+        "attempt": 3,
+        "selected_at": "2027-01-01T06:59:39.976Z",
+        "from_content_type": "ritual_recipe",
+        "from_seed_topic_thesis": "The Weekly Crossing is a practical recurring ritual for metabolizing drift before it hardens."
+      },
+      "skip_reason": null
     }
   ]
 }
